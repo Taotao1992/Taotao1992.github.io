@@ -21,6 +21,7 @@ permalink: /news/
   <div class="showcase-card">
     <h3>Recent Highlights</h3>
     <ul class="timeline">
+      <li>Paper accepted to <strong>AAAI 2027</strong> (CORE A*, CCF-A)</li>
       <li>Our survey on evidence tracing and execution provenance in LLM agents accepted by <strong>TMLR</strong></li>
       <li>Paper accepted to <a href="https://arxiv.org/abs/2609.25913">WSDM 2027 Findings</a></li>
       <li>Two National Industry PhD Program Round 7 awards (2026–2030)</li>
@@ -38,6 +39,8 @@ permalink: /news/
 </div>
 
 ## Archive
+
+[12/2026] Our paper, <em>DECOR: Contrasting Against Dependency-Preserving Negatives for Unsupervised Disentanglement</em>, has been accepted to <strong>AAAI 2027</strong> (CORE A*, CCF-A; 13.2% acceptance rate).
 
 [11/2026] Our paper, <em>When Does Execution Provenance Help Agent Memory Retrieval?</em>, has been accepted to <strong>WSDM 2027 Findings</strong>. <a class="inline-link" href="https://arxiv.org/abs/2609.25913">arXiv</a>
 
