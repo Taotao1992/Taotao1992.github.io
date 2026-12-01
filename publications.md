@@ -22,8 +22,8 @@ permalink: /publications/
 <div class="pubs">
   <div class="pubs-toolbar">
     <div class="pubs-years" role="tablist" aria-label="Filter publications by year">
-      <button class="pubs-year-btn is-active" type="button" role="tab" aria-selected="true" data-year="all">All <span>39</span></button>
-      <button class="pubs-year-btn" type="button" role="tab" aria-selected="false" data-year="2026">2026 <span>8</span></button>
+      <button class="pubs-year-btn is-active" type="button" role="tab" aria-selected="true" data-year="all">All <span>40</span></button>
+      <button class="pubs-year-btn" type="button" role="tab" aria-selected="false" data-year="2026">2026 <span>9</span></button>
       <button class="pubs-year-btn" type="button" role="tab" aria-selected="false" data-year="2025">2025 <span>9</span></button>
       <button class="pubs-year-btn" type="button" role="tab" aria-selected="false" data-year="2024">2024 <span>4</span></button>
       <button class="pubs-year-btn" type="button" role="tab" aria-selected="false" data-year="2023">2023 <span>5</span></button>
@@ -41,6 +41,18 @@ permalink: /publications/
 <section class="pub-year-section" data-year="2026">
 <h2 class="pub-year">2026</h2>
 <div class="pub-cards">
+
+  <article class="pub-card" id="aaai-2027-decor">
+    <div class="pub-card-top">
+      <span class="pub-venue-tag">AAAI'27</span>
+      <span class="pub-type-tag">Conference</span>
+      <span class="badge core">CORE A*</span>
+      <span class="badge ccf">CCF-A</span>
+    </div>
+    <div class="pub-title">DECOR: Contrasting Against Dependency-Preserving Negatives for Unsupervised Disentanglement</div>
+    <div class="pub-authors">Zhangkai Wu, Xu Zhang, Zhihong Cui, Zhihao Hao, Xianxun Zhu, Taotao Cai, Yanming Zhu, Kaize Shi</div>
+    <div class="pub-venue-full">AAAI Conference on Artificial Intelligence (AAAI), Main Technical Track, 2027 · Accepted</div>
+  </article>
 
   <article class="pub-card" id="wsdm-2027-provenance-memory">
     <div class="pub-card-top">
