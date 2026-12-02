@@ -1,0 +1,37 @@
+{%- assign p = include.pub -%}
+{%- assign img = '/assets/img/pubs/' | append: p.image | relative_url -%}
+{%- assign is_cover = false -%}{%- if p.image contains '.svg' -%}{%- assign is_cover = true -%}{%- endif -%}
+<article class="pub-card" id="{{ p.anchor | default: p.key }}">
+  <figure class="pub-media{% if is_cover %} is-cover{% endif %}">
+    {%- if p.image_full %}
+    <button class="pub-zoom" type="button" data-full="{{ '/assets/img/pubs/' | append: p.image_full | relative_url }}" data-caption="{{ p.title | escape }}" aria-label="Enlarge figure: {{ p.title | escape }}">
+      <img src="{{ img }}" alt="Figure from “{{ p.title | escape }}”" loading="lazy" decoding="async" />
+      <span class="pub-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16"><path d="M6.5 1a5.5 5.5 0 0 1 4.38 8.83l3.4 3.4a.9.9 0 0 1-1.27 1.27l-3.4-3.4A5.5 5.5 0 1 1 6.5 1zm0 1.8a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4zM6.5 4.3c.4 0 .75.34.75.75v.7h.7a.75.75 0 0 1 0 1.5h-.7v.7a.75.75 0 0 1-1.5 0v-.7h-.7a.75.75 0 0 1 0-1.5h.7v-.7c0-.41.34-.75.75-.75z" fill="currentColor"/></svg></span>
+    </button>
+    {%- else %}
+    <img src="{{ img }}" alt="" loading="lazy" decoding="async" />
+    {%- endif %}
+    <span class="pub-badge">{{ p.venue }}</span>
+  </figure>
+  <div class="pub-body">
+    <h3 class="pub-title">{{ p.title }}</h3>
+    <p class="pub-authors">{{ p.authors | escape | replace: 'Taotao Cai', '<strong>Taotao Cai</strong>' }}</p>
+    <p class="pub-venue">{{ p.venue_full }}</p>
+    {%- if p.note %}
+    <p class="pub-note"><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l1.98 4.02 4.43.64-3.2 3.13.75 4.41L8 11.32 4.04 13.4l.75-4.41-3.2-3.13 4.43-.64z" fill="currentColor"/></svg>{{ p.note }}</p>
+    {%- endif %}
+    <div class="pub-meta">
+      <span class="pub-chip is-type">{{ p.type }}</span>
+      {%- for t in p.tags %}
+      <span class="pub-chip is-tag{% if t == 'Accepted' %} is-accepted{% endif %}">{{ t }}</span>
+      {%- endfor %}
+      {%- for r in p.ranks %}
+      {%- assign rk = 'is-era' -%}{%- if r contains 'CORE' -%}{%- assign rk = 'is-core' -%}{%- elsif r contains 'CCF' -%}{%- assign rk = 'is-ccf' -%}{%- endif %}
+      <span class="pub-chip {{ rk }}">{{ r }}</span>
+      {%- endfor %}
+      {%- for l in p.links %}
+      <a class="pub-link" href="{{ l.url }}">{{ l.label }}</a>
+      {%- endfor %}
+    </div>
+  </div>
+</article>

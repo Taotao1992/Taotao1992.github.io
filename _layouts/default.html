@@ -6,6 +6,11 @@
     <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
     <meta name="description" content="{{ site.description }}" />
     <link rel="icon" href="{{ "/assets/img/avatar-cartoon.jpg" | relative_url }}" />
+    {% if page.url contains '/publications' %}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" />
+    {% endif %}
     <link rel="stylesheet" href="{{ "/assets/style.css" | relative_url }}" />
   </head>
   <body>
@@ -100,20 +105,8 @@
     {% if page.url contains '/publications' %}
     <script>
       (function () {
-        // 1) Highlight the site owner in author lists (both "Taotao Cai" and "Cai, Taotao").
-        const authorEls = document.querySelectorAll('.pub-authors');
-        for (const el of authorEls) {
-          let html = el.innerHTML;
-          html = html.replaceAll('<strong>Taotao Cai</strong>', '%%BOLD_TAOTAO_CAI%%');
-          html = html.replaceAll('<strong>Cai, Taotao</strong>', '%%BOLD_CAI_TAOTAO%%');
-          html = html.replaceAll('Taotao Cai', '<strong>Taotao Cai</strong>');
-          html = html.replaceAll('Cai, Taotao', '<strong>Cai, Taotao</strong>');
-          html = html.replaceAll('%%BOLD_TAOTAO_CAI%%', '<strong>Taotao Cai</strong>');
-          html = html.replaceAll('%%BOLD_CAI_TAOTAO%%', '<strong>Cai, Taotao</strong>');
-          el.innerHTML = html;
-        }
-
-        // 2) Year tabs + full-text search across all publications.
+        // Author highlighting is done at build time (_includes/pub-card.html).
+        // 1) Year tabs + full-text search across all publications.
         const root = document.querySelector('.pubs');
         if (!root) return;
         const tabs = Array.from(root.querySelectorAll('.pubs-year-btn'));
@@ -161,6 +154,24 @@
         }
         if (input) input.addEventListener('input', applyFilter);
         applyFilter();
+
+        // 2) Click a figure to see it full size.
+        const box = document.getElementById('pub-lightbox');
+        if (!box || typeof box.showModal !== 'function') return;
+        const boxImg = box.querySelector('img');
+        const boxCap = box.querySelector('.pub-lightbox-caption');
+        root.addEventListener('click', function (event) {
+          const btn = event.target.closest('.pub-zoom');
+          if (!btn) return;
+          boxImg.src = btn.dataset.full;
+          boxImg.alt = 'Figure from: ' + btn.dataset.caption;
+          boxCap.textContent = btn.dataset.caption;
+          box.showModal();
+        });
+        box.addEventListener('click', function (event) {
+          if (event.target === box || event.target.closest('.pub-lightbox-close')) box.close();
+        });
+        box.addEventListener('close', function () { boxImg.removeAttribute('src'); });
       })();
     </script>
       {% endif %}
