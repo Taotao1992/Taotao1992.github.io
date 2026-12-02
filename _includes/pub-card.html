@@ -1,7 +1,8 @@
 {%- assign p = include.pub -%}
 {%- assign img = '/assets/img/pubs/' | append: p.image | relative_url -%}
 {%- assign is_cover = false -%}{%- if p.image contains '.svg' -%}{%- assign is_cover = true -%}{%- endif -%}
-<article class="pub-card" id="{{ p.anchor | default: p.key }}">
+<article class="pub-card{% unless p.image %} no-media{% endunless %}" id="{{ p.anchor | default: p.key }}">
+  {%- if p.image %}
   <figure class="pub-media{% if is_cover %} is-cover{% endif %}">
     {%- if p.image_full %}
     <button class="pub-zoom" type="button" data-full="{{ '/assets/img/pubs/' | append: p.image_full | relative_url }}" data-caption="{{ p.title | escape }}" aria-label="Enlarge figure: {{ p.title | escape }}">
@@ -13,7 +14,11 @@
     {%- endif %}
     <span class="pub-badge">{{ p.venue }}</span>
   </figure>
+  {%- endif %}
   <div class="pub-body">
+    {%- unless p.image %}
+    <span class="pub-badge is-inline">{{ p.venue }}</span>
+    {%- endunless %}
     <h3 class="pub-title">{{ p.title }}</h3>
     <p class="pub-authors">{{ p.authors | escape | replace: 'Taotao Cai', '<strong>Taotao Cai</strong>' }}</p>
     <p class="pub-venue">{{ p.venue_full }}</p>
