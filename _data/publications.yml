@@ -9,7 +9,7 @@
 #   ranks      optional ranking chips: CORE ..., CCF-..., ERA ... (colour is picked from the prefix)
 #   links      optional buttons, e.g. - {label: arXiv, url: https://arxiv.org/abs/...}
 #   note       optional highlight line (award, special issue, ...)
-#   image      thumbnail file in assets/img/pubs/ (a paper figure, or an .svg cover)
+#   image      thumbnail of a figure from the paper, file in assets/img/pubs/ (leave out if none yet)
 #   image_full optional large version opened in the lightbox when the thumbnail is clicked
 
 - key: aaai27-decor
@@ -22,7 +22,8 @@
   title: "DECOR: Contrasting Against Dependency-Preserving Negatives for Unsupervised Disentanglement"
   authors: "Zhangkai Wu, Xu Zhang, Zhihong Cui, Zhihao Hao, Xianxun Zhu, Taotao Cai, Yanming Zhu, Kaize Shi"
   venue_full: "AAAI Conference on Artificial Intelligence (AAAI), Main Technical Track, 2027"
-  image: aaai27-decor.svg
+  image: aaai27-decor.webp
+  image_full: aaai27-decor-full.webp
 
 - key: wsdm27-execution-provenance
   anchor: wsdm-2027-provenance-memory
@@ -97,7 +98,8 @@
   title: "MARS: A Multi-Agent Collaborative Reasoning Framework for Service Recommendation"
   authors: "Mingyi Liu, Zijie Yin, Congcong Tian, Shuang Yu, Taotao Cai, Zhihui Xu, Zhongjie Wang"
   venue_full: "IEEE Transactions on Services Computing (TSC), 2026"
-  image: tsc26-mars.svg
+  image: tsc26-mars.webp
+  image_full: tsc26-mars-full.webp
 
 - key: tcss26-truth-discovery
   year: 2026
@@ -106,7 +108,8 @@
   title: "Truth Discovery From Multiple Dependent Sources"
   authors: "Shuang Wang, He Zhang, Xiaoping Li, Taotao Cai, Michael Sheng, Jixiang Lu"
   venue_full: "IEEE Transactions on Computational Social Systems (TCSS), 2026"
-  image: tcss26-truth-discovery.svg
+  image: tcss26-truth-discovery.webp
+  image_full: tcss26-truth-discovery-full.webp
 
 - key: bspc26-pain-classification
   year: 2026
@@ -125,7 +128,8 @@
   title: "Personalized Short-term and Periodic Long-term Preferences Modeling with Contrastive Learning for Next POI Recommendation"
   authors: "Mo Li, Zhaosong Zhao, Mingyang Ma, Linlin Ding, Taotao Cai"
   venue_full: "IEEE Transactions on Computational Social Systems (TCSS), 2025"
-  image: tcss25-next-poi.svg
+  image: tcss25-next-poi.webp
+  image_full: tcss25-next-poi-full.webp
 
 - key: jstars25-lg-umer
   year: 2025
@@ -190,7 +194,8 @@
   title: "Efficient Influential Nodes Tracking via Link Prediction in Evolving Networks"
   authors: "Kexin Zhang, Taotao Cai, Zhaoyu Liu, Shuang Teng, Yi Wang, Yu Chen, Ji Zhang"
   venue_full: "IEEE Internet of Things Journal, 2025"
-  image: iotj25-influential-nodes.svg
+  image: iotj25-influential-nodes.webp
+  image_full: iotj25-influential-nodes-full.webp
 
 - key: air25-model-inversion-survey
   year: 2025
@@ -225,7 +230,8 @@
   title: "Optimal Treatment Strategies for Critical Patients with Deep Reinforcement Learning"
   authors: "Simi Job, Xiaohui Tao, Lin Li, Haoran Xie, Taotao Cai, Jianming Yong, Qing Li"
   venue_full: "ACM Transactions on Intelligent Systems and Technology (TIST), 2024"
-  image: tist24-critical-care-drl.svg
+  image: tist24-critical-care-drl.webp
+  image_full: tist24-critical-care-drl-full.webp
 
 - key: jstars24-mdcga-net
   year: 2024
@@ -234,7 +240,8 @@
   title: "MDCGA-Net: Multi-Scale Direction Context-Aware Network with Global Attention for Building Extraction from Remote Sensing Images"
   authors: "Penghui Niu, Junhua Gu, Yajuan Zhang, Ping Zhang, Taotao Cai, Wenjia Xu, Jungong Han"
   venue_full: "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS), 2024"
-  image: jstars24-mdcga-net.svg
+  image: jstars24-mdcga-net.webp
+  image_full: jstars24-mdcga-net-full.webp
 
 - key: tkde24-framu
   year: 2024
@@ -256,7 +263,8 @@
   title: "A Survey on Truth Discovery: Concepts, Methods, Applications, and Opportunities"
   authors: "Shuang Wang, He Zhang, Quan Z Sheng, Xiaoping Li, Zhu Sun, Taotao Cai, Wei Emma Zhang, Jian Yang, Qing Gao"
   venue_full: "IEEE Transactions on Big Data, 2024"
-  image: tbd24-truth-discovery-survey.svg
+  image: tbd24-truth-discovery-survey.webp
+  image_full: tbd24-truth-discovery-survey-full.webp
 
 - key: tkde23-reconnecting
   year: 2023
@@ -279,7 +287,8 @@
   title: "Towards Multi-User, Secure, and Verifiable kNN Query in Cloud Database"
   authors: "Ningning Cui, Kang Qiao, Taotao Cai, Jianxin Li, Xiaochun Yang, Jie Cui, Hong Zhong"
   venue_full: "IEEE Transactions on Knowledge and Data Engineering (TKDE), 2023"
-  image: tkde23-secure-knn.svg
+  image: tkde23-secure-knn.webp
+  image_full: tkde23-secure-knn-full.webp
 
 - key: sensors23-traffic-gnn
   year: 2023
@@ -299,7 +308,6 @@
   title: "YOLO-SA: An Efficient Object Detection Model Based on Self-Attention Mechanism"
   authors: "Ang Li, Xiangyu Song, Shijie Sun, Zhaoyang Zhang, Taotao Cai, Huansheng Song"
   venue_full: "Joint APWeb-WAIM Conference on Web and Big Data, 2023"
-  image: apweb23-yolo-sa.svg
 
 - key: apweb23-ecs-stpm
   year: 2023
@@ -309,7 +317,8 @@
   title: "ECS-STPM: An Efficient Model for Tunnel Fire Anomaly Detection"
   authors: "Huansheng Song, Ya Wen, Xiangyu Song, Shijie Sun, Taotao Cai, Jianxin Li"
   venue_full: "Joint APWeb-WAIM Conference on Web and Big Data, 2023"
-  image: apweb23-ecs-stpm.svg
+  image: apweb23-ecs-stpm.webp
+  image_full: apweb23-ecs-stpm-full.webp
 
 - key: tkde22-anchored-vertex-tracking
   year: 2022
@@ -400,7 +409,8 @@
   title: "Anchored Vertex Exploration for Community Engagement in Social Networks"
   authors: "Taotao Cai, Jianxin Li, Nur Al Hasan Haldar, Ajmal Mian, John Yearwood, Timos Sellis"
   venue_full: "IEEE International Conference on Data Engineering (ICDE), 2020"
-  image: icde20-anchored-vertex.svg
+  image: icde20-anchored-vertex.webp
+  image_full: icde20-anchored-vertex-full.webp
 
 - key: jcin20-anchor-vertex
   year: 2020
@@ -409,7 +419,6 @@
   title: "Anchor Vertex Selection for Enhanced Reliability of Traffic Offloading Service in Edge-Enabled Mobile P2P Social Networks"
   authors: "Hengda Zhang, Xiaofei Wang, Hao Fan, Taotao Cai, Jianxin Li, Xiuhua Li, Victor C. M. Leung"
   venue_full: "Journal of Communications and Information Networks, 2020"
-  image: jcin20-anchor-vertex.svg
 
 - key: adma19-news-stock
   year: 2019
@@ -419,7 +428,6 @@
   title: "Correlate Influence News Article Events to Stock Quote Movement"
   authors: "Arun Chaitanya Mandalapu, Saranya Gunabalan, Avinash Sadineni, Taotao Cai, Nur Al Hasan Haldar, Jianxin Li"
   venue_full: "International Conference on Advanced Data Mining and Applications (ADMA), 2019"
-  image: adma19-news-stock.svg
 
 - key: icde18-him
   year: 2018
@@ -429,7 +437,8 @@
   title: "Holistic Influence Maximization for Targeted Advertisements in Spatial Social Networks"
   authors: "Jianxin Li, Taotao Cai, Ajmal Mian, Ronghua Li, Timos Sellis, Jeffrey Xu Yu"
   venue_full: "IEEE International Conference on Data Engineering (ICDE), 2018"
-  image: icde18-him.svg
+  image: icde18-him.webp
+  image_full: icde18-him-full.webp
 
 - key: wwwj17-skyline
   year: 2017
@@ -450,4 +459,5 @@
   title: "Efficient Algorithm for Distance-based Representative Skyline Computation in 2D Space"
   authors: "Taotao Cai, Rong-Hua Li, Jeffrey Xu Yu, Rui Mao, Yadi Cai"
   venue_full: "Joint APWeb-WAIM Conference on Web and Big Data, 2015"
-  image: apweb15-skyline.svg
+  image: apweb15-skyline.webp
+  image_full: apweb15-skyline-full.webp
