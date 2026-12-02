@@ -9,8 +9,8 @@ title: Home
   </div>
   <div class="hero-main">
     <div class="hero-copy">
-      <div class="hero-kicker">Senior Lecturer in Computing · UniSQ</div>
-      <h1 class="hero-title">Dr. Taotao Cai</h1>
+      <div class="hero-kicker">Associate Professor in Computing · UniSQ</div>
+      <h1 class="hero-title">A/Prof. Taotao Cai</h1>
       <p class="hero-summary">
         I develop graph learning and trustworthy AI for networked decision-making,
         now extending to provenance-aware LLM agents and graph-based industrial discovery.
@@ -38,7 +38,7 @@ title: Home
 
 ## Profile
 
-Dr Taotao Cai is a Senior Lecturer in Computing at the University of Southern Queensland (UniSQ), Program Director for the Master of Cyber Security, and an Honorary Lecturer at Macquarie University. He has also undertaken leadership roles in HDR coordination and major course convenorship in Data Science and Artificial Intelligence.
+Dr Taotao Cai is an Associate Professor in Computing at the University of Southern Queensland (UniSQ), Program Director for the Master of Cyber Security, and an Honorary Lecturer at Macquarie University. He has also undertaken leadership roles in HDR coordination and major course convenorship in Data Science and Artificial Intelligence.
 
 He commenced his fully funded PhD in Computer Science at The University of Western Australia in January 2017 and transferred to Deakin University in March 2019 following his principal supervisor’s move. He completed his PhD at Deakin University in November 2020. Prior to this, he obtained an M.Phil. in Computer Science from Shenzhen University. Before joining UniSQ, he was an Associate Research Fellow at Deakin University and a Postdoctoral Research Fellow at Macquarie University.
 
@@ -52,6 +52,7 @@ He commenced his fully funded PhD in Computer Science at The University of Weste
 ## News (recent)
 
 <ul class="news">
+  <li><strong>[12/2026]</strong> I am delighted to share that I have been promoted to <strong>Associate Professor</strong> at UniSQ.</li>
   <li><strong>[12/2026]</strong> Our paper, <em>DECOR: Contrasting Against Dependency-Preserving Negatives for Unsupervised Disentanglement</em>, has been accepted to <strong>AAAI 2027</strong> (CORE A*, CCF-A; 13.2% acceptance rate).</li>
   <li><strong>[11/2026]</strong> Our paper, <em>When Does Execution Provenance Help Agent Memory Retrieval?</em>, has been accepted to <strong>WSDM 2027 Findings</strong>. <a class="inline-link" href="https://arxiv.org/abs/2609.25913">arXiv</a></li>
   <li><strong>[10/2026]</strong> Invited talk at the IEEE WA SMC Chapter: <em>From Agent Traces to Trustworthy Memory: Provenance, Governance, and Repair in LLM Agents</em>.<br/>
