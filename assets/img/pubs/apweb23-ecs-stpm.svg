@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#f4fafa"/><stop offset="1" stop-color="#e0f1f0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.7" cy="0.35" r="0.6">
+    <stop offset="0" stop-color="#ea580c" stop-opacity="0.10"/><stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.4" fill="#1b3765" opacity="0.10"/>
+  </pattern>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+  </marker>
+</defs>
+<rect width="960" height="600" fill="url(#bg)"/>
+<rect width="960" height="600" fill="url(#dots)"/>
+<rect width="960" height="600" fill="url(#glow)"/>
+<path d="M80,420 L80,250 C80,110 420,110 420,250 L420,420" fill="#fff" stroke="#1b3765" stroke-width="5.20" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M150,420 L200,280 L300,280 L350,420" fill="none" stroke="#94a3b8" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="8 8"/>
+<path d="M215,300 C205,265 240,250 238,225 C262,250 262,268 252,282 C268,276 272,262 270,252 C292,278 290,312 250,322 Z" fill="#f97316" stroke="none" stroke-width="3.90" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+<path d="M240,318 C232,300 246,290 248,278 C262,296 260,310 252,318 Z" fill="#fde047" stroke="none" stroke-width="3.90" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<rect x="480.0" y="130.0" width="420.0" height="260.0" rx="16" fill="#fff" opacity="1" stroke="#94a3b8" stroke-width="2.60"/>
+<path d="M500,301 L510,313 L519,317 L528,305 L538,296 L548,286 L557,281 L566,283 L576,298 L586,309 L595,308 L604,301 L614,291 L624,285 L633,291 L642,294 L652,300 L662,308 L671,314 L680,311 L690,295 L700,281 L709,289 L718,300 L728,300 L738,316 L747,314 L756,300 L766,215 L776,180 L785,215 L794,300 L804,308 L814,315 L823,319 L832,300 L842,295 L852,292 L861,293 L870,303" fill="none" stroke="#0d9488" stroke-width="3.90" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<rect x="745.0" y="150.0" width="56.0" height="225.0" rx="8" fill="#f97316" opacity="0.14"/>
+<text x="773.0" y="172.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#c2410c" text-anchor="middle" letter-spacing="0">anomaly</text>
+<line x1="500.0" y1="330.0" x2="885.0" y2="330.0" stroke="#94a3b8" stroke-width="1.95" stroke-linecap="round" opacity="1" stroke-dasharray="5 6"/>
+<text x="46" y="542" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="#1b3765">ECS-STPM</text><rect x="48" y="560" width="64" height="6" rx="3" fill="#0d9488"/>
+</svg>
