@@ -24,7 +24,7 @@ permalink: /grants-projects/
   <div class="kpi"><div class="num">$576K</div><div class="lab">Combined NIPhD value, plus tuition waivers</div></div>
 </div>
 
-## Australian Economic Accelerator (AEA) Ignite
+## Australia's Economic Accelerator (AEA) Ignite
 
 <div class="grant-stack">
   <article class="grant-card grant-card-wide">
@@ -68,9 +68,10 @@ permalink: /grants-projects/
   </div>
   <div class="grant-grid">
     <article class="grant-card">
-      <div class="grant-card-topline"><span>Application 42003</span><span>Lead Supervisor</span></div>
+      <div class="grant-card-topline"><span>Award 42003</span><span>Lead Supervisor</span></div>
       <h3>Construction Safety Compliance and Risk Mitigation Using Large Language Models</h3>
       <p>Develops an AI system to analyse complex construction safety plans, identify potential risks, and reduce manual review burden and human error. Expected outcomes include a validated prototype and stronger evidence for AI-enabled construction safety assurance.</p>
+      <p class="grant-person">PhD student: <strong>Xiaoyang Li</strong>, from January 2027</p>
       <div class="chip-row">
         <span class="chip">LLMs</span>
         <span class="chip">Construction safety</span>
@@ -78,9 +79,10 @@ permalink: /grants-projects/
       </div>
     </article>
     <article class="grant-card">
-      <div class="grant-card-topline"><span>Application 42049</span><span>Co-Supervisor · Lead: Prof. Pingan Song</span></div>
+      <div class="grant-card-topline"><span>Award 42049</span><span>Co-Supervisor · Lead: Prof. Pingan Song</span></div>
       <h3>AI-Enabled Discovery of High-Performance Fire-Retardant Materials</h3>
       <p>Develops an AI-assisted materials discovery framework for high-performance fire-retardant coatings, supporting safer buildings and innovation in Australia’s construction sector.</p>
+      <p class="grant-person">PhD student: <strong>Xinyu Wei</strong>, from January 2027</p>
       <div class="chip-row">
         <span class="chip">Materials AI</span>
         <span class="chip">Fire safety</span>

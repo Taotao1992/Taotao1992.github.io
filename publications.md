@@ -10,7 +10,7 @@ permalink: /publications/
 
 <div class="section-intro">
   <h2>Publication Profile</h2>
-  <p>30+ peer-reviewed outputs with strong representation in CORE A* and high-impact journals, spanning graph learning, trustworthy AI, and applied intelligent systems.</p>
+  <p>Nearly 40 peer-reviewed papers with strong representation in CORE A* venues and high-impact journals, spanning agent memory, graph learning, trustworthy AI, and applied intelligent systems.</p>
   <div class="chip-row">
     <span class="chip">CORE A*</span>
     <span class="chip">TKDE / ICDE</span>
@@ -72,7 +72,7 @@ permalink: /publications/
     </div>
     <div class="pub-title">From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents</div>
     <div class="pub-authors">Yiqi Wang, Jiaqi Zhang, Zhangkai Wu, Taotao Cai, Zirui Liu, Zequn Sun, Mingkai Zheng, Manqing Dong, Yu-Xuan Qiu, Xuefei Yin, Yanming Zhu</div>
-    <div class="pub-venue-full">Transactions on Machine Learning Research (TMLR), 2026</div>
+    <div class="pub-venue-full">Transactions on Machine Learning Research (TMLR), October 2026 <a class="inline-link" href="https://openreview.net/forum?id=iwYk6keMAM">OpenReview</a> <a class="inline-link" href="https://openreview.net/pdf?id=iwYk6keMAM">PDF</a> <a class="inline-link" href="https://arxiv.org/abs/2606.04990">arXiv</a> <a class="inline-link" href="https://github.com/xiaoqi-7/Agent-Tracing-Survey">Resources</a></div>
   </article>
 
   <article class="pub-card">
@@ -161,7 +161,7 @@ permalink: /publications/
       <span class="pub-venue-tag">JSTARS</span>
       <span class="pub-type-tag">Journal</span>
     </div>
-    <div class="pub-title">LG-Umer: A UNet-like Network Integrating Local-Global Features with a Novel Attention Mechanism for Road Extraction from Remote Sensing Images</div>
+    <div class="pub-title">LG-Umer: UNet-Like Network Integrate Local-Global Feature With Novel Attention for Road Extraction From Remote Sensing Images</div>
     <div class="pub-authors">Penghui Niu, Taotao Cai, Yajuan Zhang, Ping Zhang, Wenjia Xu, Junhua Gu, Jungong Han</div>
     <div class="pub-venue-full">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS), 2025</div>
   </article>
@@ -225,7 +225,7 @@ permalink: /publications/
       <span class="pub-type-tag">Journal</span>
     </div>
     <div class="pub-title">Deep Learning Model Inversion Attacks and Defenses: A Comprehensive Survey</div>
-    <div class="pub-authors">Wencheng Yang, Song Wang, Di Wu, Taotao Cai, Yanming Zhu, Shicheng Wei, Yiying Zhang, Xu Yang, Yan Li</div>
+    <div class="pub-authors">Wencheng Yang, Song Wang, Di Wu, Taotao Cai, Yanming Zhu, Shicheng Wei, Yiying Zhang, Xu Yang, Zhaohui Tang, Yan Li</div>
     <div class="pub-venue-full">Artificial Intelligence Review, 2025</div>
   </article>
 
@@ -305,7 +305,7 @@ permalink: /publications/
       <span class="badge ccf">CCF-A</span>
     </div>
     <div class="pub-title">Reconnecting the Estranged Relationships: Optimizing the Influence Propagation in Evolving Networks</div>
-    <div class="pub-authors">Taotao Cai, Qi Lei, Quan Z. Sheng, Ningning Cui, Shuiqiao Yang, Jian Yang, Wei Emma Zhang, Adnan Mahamood</div>
+    <div class="pub-authors">Taotao Cai, Qi Lei, Quan Z. Sheng, Ningning Cui, Shuiqiao Yang, Jian Yang, Wei Emma Zhang, Adnan Mahmood</div>
     <div class="pub-venue-full">IEEE Transactions on Knowledge and Data Engineering (TKDE), 2023</div>
   </article>
 
@@ -317,7 +317,7 @@ permalink: /publications/
       <span class="badge ccf">CCF-A</span>
     </div>
     <div class="pub-title">Towards Multi-User, Secure, and Verifiable kNN Query in Cloud Database</div>
-    <div class="pub-authors">Ningning Cui, Kang Qiao, Taotao Cai, Jianxin Li, Xiaochun Yang, Jie Cui, Hong Zhong</div>
+    <div class="pub-authors">Ningning Cui, Kang Qian, Taotao Cai, Jianxin Li, Xiaochun Yang, Jie Cui, Hong Zhong</div>
     <div class="pub-venue-full">IEEE Transactions on Knowledge and Data Engineering (TKDE), 2023</div>
   </article>
 
@@ -326,8 +326,8 @@ permalink: /publications/
       <span class="pub-venue-tag">Sensors</span>
       <span class="pub-type-tag">Journal</span>
     </div>
-    <div class="pub-title">Dynamic Correlation Adjacency Matrix Based Graph Neural Network for Traffic Flow Prediction</div>
-    <div class="pub-authors">Junhua Gu, Zhihao Jia, Taotao Cai, Xiangyu Song, Adnan Mahamood</div>
+    <div class="pub-title">Dynamic Correlation Adjacency-Matrix-Based Graph Neural Networks for Traffic Flow Prediction</div>
+    <div class="pub-authors">Junhua Gu, Zhihao Jia, Taotao Cai, Xiangyu Song, Adnan Mahmood</div>
     <div class="pub-venue-full">Sensors, 2023</div>
   </article>
 
@@ -382,7 +382,7 @@ permalink: /publications/
       <span class="badge ccf">CCF-A</span>
     </div>
     <div class="pub-title">Top-k Socio-Spatial Co-engaged Location Selection for Social Users</div>
-    <div class="pub-authors">Nur Al Hasan Haldar, Jianxin Li, Mohammed Eunus Ali, Taotao Cai, Timos Sellis, Mark Reynolds</div>
+    <div class="pub-authors">Nur Al Hasan Haldar, Jianxin Li, Mohammed Eunus Ali, Taotao Cai, Yunliang Chen, Timos Sellis, Mark Reynolds</div>
     <div class="pub-venue-full">IEEE Transactions on Knowledge and Data Engineering (TKDE), 2022</div>
   </article>
 
@@ -393,7 +393,7 @@ permalink: /publications/
       <span class="badge metric">ERA B</span>
     </div>
     <div class="pub-title">A Survey on Deep Learning based Knowledge Tracing</div>
-    <div class="pub-authors">Xiangyu Song, Jianxin Li, Taotao Cai, Shuiqiao Yang, Tingting Yang, Chenfei Liu</div>
+    <div class="pub-authors">Xiangyu Song, Jianxin Li, Taotao Cai, Shuiqiao Yang, Tingting Yang, Chengfei Liu</div>
     <div class="pub-venue-full">Knowledge-Based Systems, 2022</div>
   </article>
 
@@ -411,7 +411,7 @@ permalink: /publications/
   <article class="pub-card">
     <div class="pub-card-top">
       <span class="pub-venue-tag">ADMA'22</span>
-      <span class="pub-type-tag">Conference</span>
+      <span class="pub-type-tag">Edited Volume</span>
     </div>
     <div class="pub-title">Advanced Data Mining and Applications: 18th International Conference, ADMA 2022, Proceedings</div>
     <div class="pub-authors">Weitong Chen, Lina Yao, Taotao Cai, Shirui Pan, Tao Shen, Xue Li</div>
@@ -429,7 +429,7 @@ permalink: /publications/
     <div class="pub-card-top">
       <span class="pub-venue-tag">TKDE</span>
       <span class="pub-type-tag">Journal</span>
-      <span class="badge core">ERA A*</span>
+      <span class="badge core">CORE A*</span>
       <span class="badge ccf">CCF-A</span>
     </div>
     <div class="pub-title">Target-aware Holistic Influence Maximization in Spatial Social Networks</div>
@@ -443,8 +443,8 @@ permalink: /publications/
       <span class="pub-type-tag">Journal</span>
       <span class="badge core">CORE A*</span>
     </div>
-    <div class="pub-title">Community-diversity Driven Influence Maximization on Social Networks</div>
-    <div class="pub-authors">Jianxin Li, Taotao Cai, Xinjue Wang, Ke Deng, Timos Sellis, Jeffrey Xu Yu</div>
+    <div class="pub-title">Community-Diversified Influence Maximization in Social Networks</div>
+    <div class="pub-authors">Jianxin Li, Taotao Cai, Ke Deng, Xinjue Wang, Timos Sellis, Feng Xia</div>
     <div class="pub-venue-full">Information Systems, 2020</div>
     <div class="pub-note">Selected as one of the most influential papers of the past decade, featured in the journal’s 50th Anniversary Virtual Special Issue.</div>
   </article>
@@ -484,7 +484,7 @@ permalink: /publications/
       <span class="pub-type-tag">Conference</span>
       <span class="badge core">CORE B</span>
     </div>
-    <div class="pub-title">Correlate Influence News Article Events to Stock Quote Movement</div>
+    <div class="pub-title">Correlate Influential News Article Events to Stock Quote Movement</div>
     <div class="pub-authors">Arun Chaitanya Mandalapu, Saranya Gunabalan, Avinash Sadineni, Taotao Cai, Nur Al Hasan Haldar, Jianxin Li</div>
     <div class="pub-venue-full">International Conference on Advanced Data Mining and Applications (ADMA), 2019</div>
   </article>
@@ -504,7 +504,7 @@ permalink: /publications/
       <span class="badge ccf">CCF-A</span>
     </div>
     <div class="pub-title">Holistic Influence Maximization for Targeted Advertisements in Spatial Social Networks</div>
-    <div class="pub-authors">Jianxin Li, Taotao Cai, Ajmal Mian, Ronghua Li, Timos Sellis, Jeffrey Xu Yu</div>
+    <div class="pub-authors">Jianxin Li, Taotao Cai, Ajmal Mian, Rong-Hua Li, Timos Sellis, Jeffrey Xu Yu</div>
     <div class="pub-venue-full">IEEE International Conference on Data Engineering (ICDE), 2018</div>
   </article>
 
@@ -522,7 +522,7 @@ permalink: /publications/
       <span class="badge metric">ERA A</span>
     </div>
     <div class="pub-title">Efficient Distance-based Representative Skyline Computation in 2D Space</div>
-    <div class="pub-authors">Rui Mao, Taotao Cai, Ronghua Li, Jeffrey Xu Yu, Jianxin Li</div>
+    <div class="pub-authors">Rui Mao, Taotao Cai, Rong-Hua Li, Jeffrey Xu Yu, Jianxin Li</div>
     <div class="pub-venue-full">World Wide Web Journal, 20(4): 621–638, 2017</div>
   </article>
 
@@ -554,9 +554,9 @@ permalink: /publications/
 # Patents
 
 <ul>
-  <li>PCT/CN2015/081145 — REJECT RATE-CONTROLLABLE METROPOLIS-HASTINGS GRAPH SAMPLING ALGORITHM. <a class="inline-link" href="http://zljs.wx.jiangdu.gov.cn/patent/view.html?patid=PCT/CN2015/081145&sc=&q=in%3A%28CAI%2C%20Taotao%20%E8%94%A1%E6%B6%9B%E6%B6%9B%29&fq=&sort=&sortField=&page=1&rows=10">View</a></li>
-  <li>PCT/CN2015/081146 — DISTANCE-BASED ALGORITHM FOR SOLVING REPRESENTATIVE NODE SET IN TWO DIMENSIONAL SPACE. <a class="inline-link" href="http://zljs.wx.jiangdu.gov.cn/patent/view.html?patid=PCT/CN2015/081146&sc=&q=in%3A%28CAI%2C%20Taotao%20%E8%94%A1%E6%B6%9B%E6%B6%9B%29&fq=&sort=&sortField=&page=1&rows=10">View</a></li>
-  <li>PCT/CN2015/079176 — COMMUNITY SEARCH ALGORITHM BASED ON K-KERNEL. <a class="inline-link" href="http://zljs.wx.jiangdu.gov.cn/patent/view.html?patid=PCT/CN2015/079176&sc=&q=in%3A%28CAI%2C%20Taotao%20%E8%94%A1%E6%B6%9B%E6%B6%9B%29&fq=&sort=&sortField=&page=1&rows=10">View</a></li>
-  <li>PCT/CN2016/085242 — METHOD AND DEVICE FOR ESTIMATING USER INFLUENCE IN SOCIAL NETWORK USING GRAPH SIMPLIFICATION TECHNIQUE. <a class="inline-link" href="http://zljs.wx.jiangdu.gov.cn/patent/view.html?patid=PCT/CN2016/085242&sc=&q=in%3A%28CAI%2C%20Taotao%20%E8%94%A1%E6%B6%9B%E6%B6%9B%29&fq=&sort=&sortField=&page=1&rows=10">View</a></li>
-  <li>PCT/CN2015/081147 — GENERALIZED MAXIMUM-DEGREE RANDOM WALK GRAPH SAMPLING ALGORITHM. <a class="inline-link" href="http://zljs.wx.jiangdu.gov.cn/patent/view.html?patid=PCT/CN2015/081147&sc=&q=in%3A%28CAI%2C%20Taotao%20%E8%94%A1%E6%B6%9B%E6%B6%9B%29&fq=&sort=&sortField=&page=1&rows=10">View</a></li>
+  <li>PCT/CN2015/081145. Reject rate-controllable Metropolis-Hastings graph sampling algorithm. <a class="inline-link" href="https://patents.google.com/patent/WO2016086634A1/en">View</a></li>
+  <li>PCT/CN2015/081146. Distance-based algorithm for solving representative node set in two dimensional space.</li>
+  <li>PCT/CN2015/079176. Community search algorithm based on k-kernel. <a class="inline-link" href="https://patents.google.com/patent/WO2016078368A1/en">View</a></li>
+  <li>PCT/CN2016/085242. Method and device for estimating user influence in social network using graph simplification technique. <a class="inline-link" href="https://patents.google.com/patent/WO2016202209A1/en">View</a></li>
+  <li>PCT/CN2015/081147. Generalized maximum-degree random walk graph sampling algorithm. <a class="inline-link" href="https://patents.google.com/patent/WO2016090877A1/en">View</a></li>
 </ul>

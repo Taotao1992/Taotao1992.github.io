@@ -23,7 +23,7 @@ permalink: /news/
     <ul class="timeline">
       <li>Promotion to <strong>Associate Professor</strong> at UniSQ</li>
       <li>Paper accepted to <strong>AAAI 2027</strong> (CORE A*, CCF-A)</li>
-      <li>Our survey on evidence tracing and execution provenance in LLM agents accepted by <strong>TMLR</strong></li>
+      <li>Our survey on evidence tracing and execution provenance in LLM agents published in <strong>TMLR</strong></li>
       <li>Paper accepted to <a href="https://arxiv.org/abs/2609.25913">WSDM 2027 Findings</a></li>
       <li>Two National Industry PhD Program Round 7 awards (2026–2030)</li>
       <li>Local Chair, ADC 2026: The 37th Australasian Database Conference</li>
@@ -49,7 +49,7 @@ permalink: /news/
 
 [10/2026] Delivered an invited talk for the IEEE WA Systems, Man, and Cybernetics (SMC) Chapter titled <em>From Agent Traces to Trustworthy Memory: Provenance, Governance, and Repair in LLM Agents</em>. <a class="inline-link" href="/assets/slides/ieee-wa-smc-2026-invited-talk.pdf" download>Download slides</a>
 
-[09/2026] Our survey, <em>From Agent Traces to Trust</em>, has been accepted by <strong>Transactions on Machine Learning Research (TMLR)</strong>. It reviews evidence tracing and execution provenance for trustworthy, auditable LLM agents. <a class="inline-link" href="https://arxiv.org/abs/2606.04990">Paper</a> · <a class="inline-link" href="https://github.com/xiaoqi-7/Agent-Tracing-Survey">Resources</a>
+[10/2026] Our survey, <em>From Agent Traces to Trust</em>, is now published in <strong>Transactions on Machine Learning Research (TMLR)</strong>. It reviews evidence tracing and execution provenance for trustworthy, auditable LLM agents. <a class="inline-link" href="https://openreview.net/forum?id=iwYk6keMAM">OpenReview</a> <a class="inline-link" href="https://openreview.net/pdf?id=iwYk6keMAM">PDF</a> <a class="inline-link" href="https://arxiv.org/abs/2606.04990">arXiv</a> <a class="inline-link" href="https://github.com/xiaoqi-7/Agent-Tracing-Survey">Resources</a>
 
 [07/2026] Serving as Local Chair for The 37th Australasian Database Conference (ADC 2026), listed on the official organising committee. <a class="inline-link" href="https://adc-conference.github.io/2026/organisation">Official page</a>
 
@@ -79,7 +79,7 @@ A massive thank you to our industry partners for their unwavering support, and a
 
 [05/2025] One paper accepted by WIREs Data Mining and Knowledge Discovery Journal. Congratulations to my co-supervised PhD student, Simi.
 
-[04/2025] One paper accepted by IJCAI 2025 Survey Track. Congratulation Zihan Yang.
+[04/2025] One paper accepted by IJCAI 2025 Survey Track. Congratulations to Zihan Yang.
 
 [04/2025] One paper accepted by the WWW Journal. Congratulations to my co-supervised PhD student, Simi.
 
@@ -91,9 +91,9 @@ A massive thank you to our industry partners for their unwavering support, and a
 
 [02/2025] One paper accepted by IEEE Internet of Things Journal.
 
-[02/2025] One paper accepted by Knowledge-Based System Journal. Congratulations to my co-supervised PhD student, Simi.
+[02/2025] One paper accepted by Knowledge-Based Systems Journal. Congratulations to my co-supervised PhD student, Simi.
 
-[12/2024] Delivering an invited speech in 2024 International Symposium on Artificial Intelligence and Big Data wit ([AIBDF 2024](https://www.aibdf.org/)) with the title of 'Knowledge-Driven Intelligent Traffic Safety Operation Large Mode'.
+[12/2024] Delivered an invited talk at the 2024 International Symposium on Artificial Intelligence and Big Data ([AIBDF 2024](https://www.aibdf.org/)), titled 'Knowledge-Driven Intelligent Traffic Safety Operation Large Model'.
 
 [11/2024] Our Computing Transition Project has been honored with the 2024 UniSQ Learning and Teaching Award.
 
@@ -113,7 +113,7 @@ A massive thank you to our industry partners for their unwavering support, and a
 
 [01/2024] Congratulations to my Co-supervised PhD student, Miss. Simi Job, on having her paper accepted by ACM TIST Journal.
 
-[11/2023] Our project was awarded the [best industry project outcomes](https://www.linkedin.com/feed/update/urn:li:activity:7129634663861551104/)in our course - a moment of pride and joy for the entire team.
+[11/2023] Our project was awarded the [best industry project outcomes](https://www.linkedin.com/feed/update/urn:li:activity:7129634663861551104/) in our course - a moment of pride and joy for the entire team.
 
 [11/2023] I am delighted to have the chance to be interviewed and have my work reported by the media on the important topic of "[Algorithm unlocks social reconnections](https://www.unisq.edu.au/news/2023/11/reconnection-algorithm)".
 
@@ -121,7 +121,7 @@ A massive thank you to our industry partners for their unwavering support, and a
 
 [09/2023] My paper is accepted by IEEE Transactions on Knowledge and Data Engineering (TKDE, CORE A*, CCF A, IF = 9.23).
 
-[06/2023] Invited to deliver a seminar at [Digital Media Research Centre](https://research.qut.edu.au/dmrc/)at QUT.
+[06/2023] Invited to deliver a seminar at [Digital Media Research Centre](https://research.qut.edu.au/dmrc/) at QUT.
 
 [05/2023] Two papers accepted by APWeb-WAIM Joint conference, 2023 (CORE Rank - B, CCF - C).
 

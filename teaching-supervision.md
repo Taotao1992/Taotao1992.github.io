@@ -24,7 +24,7 @@ permalink: /teaching-supervision/
 
 <div class="glass">
   <ul class="timeline">
-    <li><strong>Program Director</strong>, Master of Cyber Security (MCYS), UniSQ</li>
+    <li><strong>Program Director</strong>, Master of Cyber Security (MCYS), UniSQ (2026-present)</li>
     <li><strong>HDR Coordinator</strong>, School of Mathematics, Physics and Computing, UniSQ (2025)</li>
     <li><strong>Major Convenor (Data Science and AI)</strong>, School of MPC, UniSQ (2024-2025)</li>
     <li><strong>Course Design Lead</strong> for CSC2220 (Artificial Intelligence) with project-based, research-embedded curriculum</li>
@@ -49,13 +49,13 @@ permalink: /teaching-supervision/
     <h3>University of Southern Queensland (UniSQ)</h3>
     <ul class="timeline">
       <li>CSC1410 — Software Engineering Foundations <span class="small">(Lecturer, Unit Convenor)</span></li>
-      <li>CSC2220 — Artificial Intelligence <span class="small">(Curriculum Designing, Lecturer, Unit Convenor)</span></li>
+      <li>CSC2220 — Artificial Intelligence <span class="small">(Curriculum Design, Lecturer, Unit Convenor)</span></li>
       <li>CSC3420 — Mobile Internet Technology <span class="small">(Lecturer, Unit Convenor)</span></li>
       <li>CSC5090 — Foundations of IT Systems Administration <span class="small">(Unit Convenor)</span></li>
       <li>CSC5720 — Programming Algorithms <span class="small">(Lecturer, Unit Convenor)</span></li>
       <li>CSC6003 — Machine Learning <span class="small">(Lecturer, Unit Convenor)</span></li>
       <li>CSC6202 — Natural Language Processing: Techniques and Applications <span class="small">(Lecturer, Unit Convenor)</span></li>
-      <li>CSC6204 — Information Retrieval and Knowledge Management <span class="small">(Co-Curriculum Designing)</span></li>
+      <li>CSC6204 — Information Retrieval and Knowledge Management <span class="small">(Curriculum Co-design)</span></li>
       <li>CSC8710 — Software Design and Modelling <span class="small">(Lecturer, Unit Convenor)</span></li>
     </ul>
   </div>
@@ -84,13 +84,32 @@ permalink: /teaching-supervision/
   </div>
 </div>
 
-## HDR Supervision (Current)
+## HDR Supervision & Research Team
 
-<div class="glass">
-  <ul class="timeline">
-    <li><strong>Simi Job</strong> — Ph.D. Candidate, School of Mathematics, Physics and Computing, UniSQ, Australia</li>
-    <li><strong>Aditya Prabhakara Kamath</strong> — Ph.D. Candidate, School of Mathematics, Physics and Computing, UniSQ, Australia</li>
-    <li><strong>Md Rahman</strong> — Ph.D. Candidate, School of Mathematics, Physics and Computing, UniSQ, Australia</li>
-    <li><strong>Amrit Regmi</strong> — Master Student, School of Mathematics, Physics and Computing, UniSQ, Australia</li>
-  </ul>
+<div class="teaching-grid">
+  <div class="showcase-card">
+    <h3>Current</h3>
+    <ul class="timeline people">
+      <li><strong>Xiaoyang Li</strong>, National Industry PhD, UniSQ
+        <span class="small">Principal Supervisor · from January 2027</span>
+        <span class="small">Construction safety compliance and risk mitigation using large language models, with YJ Building Evolution</span></li>
+      <li><strong>Xinyu Wei</strong>, National Industry PhD, UniSQ
+        <span class="small">Co&#8209;Supervisor · from January 2027</span>
+        <span class="small">AI&#8209;enabled discovery of high&#8209;performance fire&#8209;retardant materials, with YJ Building Evolution</span></li>
+      <li><strong>Dr Yiqi Wang</strong>, Senior Coordinator (SafeBuild AI), UniSQ
+        <span class="small">Institute for Agriculture, Climate and the Environment</span></li>
+    </ul>
+  </div>
+  <div class="showcase-card">
+    <h3>Graduated</h3>
+    <ul class="timeline people">
+      <li><strong>Simi Job</strong>, Ph.D., UniSQ
+        <span class="small">Associate Supervisor · 2026</span></li>
+      <li><strong>Aditya Prabhakara Kamath</strong>, Ph.D., UniSQ
+        <span class="small">Associate Supervisor</span></li>
+      <li><strong>Amrit Regmi</strong>, Master of Data Science, UniSQ
+        <span class="small">Principal Supervisor · 2025</span>
+        <span class="small">Thesis: Reducing Travel Time for Emergency Vehicles</span></li>
+    </ul>
+  </div>
 </div>
