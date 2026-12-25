@@ -22,8 +22,8 @@ permalink: /professional-activities/
 
 <div class="showcase-grid">
   <div class="showcase-card">
-    <h3>IEEE</h3>
-    <p>Transactions on Knowledge and Data Engineering (TKDE), Transactions on Knowledge Discovery from Data (TKDD), and related venues.</p>
+    <h3>IEEE / ACM</h3>
+    <p>IEEE Transactions on Knowledge and Data Engineering (TKDE), ACM Transactions on Knowledge Discovery from Data (TKDD), and related venues.</p>
   </div>
   <div class="showcase-card">
     <h3>Springer / Elsevier / PLOS</h3>
@@ -38,7 +38,7 @@ permalink: /professional-activities/
 ## Conference Program Committee Member
 
 <div class="glass">
-  WWW (2024-2026); ADMA 2024 (Meta Reviewer); CIKM (2022-2025); APWeb (2023); IEEE BigData (2023); DASFAA (2023-2026); BESC (2022-2023); EUSPN (2022); ACIS (2022); AJCAI (2021); ADMA (2019-2020); ADC (2019-2020)
+  WWW (2024-2026); ADMA 2024 and 2026 (Meta Reviewer); CIKM (2022-2025); APWeb (2023); IEEE BigData (2023); DASFAA (2023-2026); BESC (2022-2023); EUSPN (2022); ACIS (2022); AJCAI (2021); ADMA (2019-2020); ADC (2019-2020)
 </div>
 
 ## Conference Reviewer
@@ -50,19 +50,21 @@ permalink: /professional-activities/
 ## Organized Conference & Special Sessions
 
 <ul class="timeline">
+  <li>Special Session Track Chair, ADMA 2027</li>
   <li>Local Chair, The 37th Australasian Database Conference (ADC 2026) <a class="inline-link" href="https://adc-conference.github.io/2026/organisation">View</a></li>
   <li>Guest Editor, Array: Special issue on Multi-modal learning and its applications in the open environment <a class="inline-link" href="https://www.sciencedirect.com/journal/array/about/call-for-papers">View</a></li>
-  <li>Registration Management Chairs, ADMA 2024 <a class="inline-link" href="https://adma2024.github.io/organisation_committee.html">View</a></li>
-  <li>Workshop Co-Chair, IEEE DSC 2023 <a class="inline-link" href="http://ieeedsc.org/2023/">View</a></li>
-  <li>Special Track Chair, BESC 2023 <a class="inline-link" href="http://besc-conf.org/2023/conference-committee">View</a></li>
+  <li>Registration Management Chair, ADMA 2024 <a class="inline-link" href="https://adma2024.github.io/organisation_committee.html">View</a></li>
+  <li>Workshop Co-Chair, IEEE DSC 2023</li>
+  <li>Special Session Chair, BESC 2023 <a class="inline-link" href="https://besc-conf.org/2023/conference-committee">View</a></li>
   <li>Guest Editor, Computing: Special issue on Link Prediction in Complex Networks <a class="inline-link" href="https://www.springer.com/journal/607/updates/23377866">View</a></li>
-  <li>Proceeding Chair, ADMA 2022 <a class="inline-link" href="https://adma2022.uqcloud.net/organisation.html">View</a></li>
+  <li>Proceedings Chair, ADMA 2022 <a class="inline-link" href="https://doi.org/10.1007/978-3-031-22064-7">View</a></li>
   <li>Publicity Chair, KDD 2022 Workshop on Responsible Recommendations (DS4RRS 2022) <a class="inline-link" href="https://rrs2022.github.io/Organization/">View</a></li>
 </ul>
 
 ## Invited Talks & External Recognition
 
 <ul class="timeline">
+  <li>Invited talk, IEEE WA Systems, Man, and Cybernetics Chapter (October 2026): <em>From Agent Traces to Trustworthy Memory: Provenance, Governance, and Repair in LLM Agents</em> <a class="inline-link" href="/assets/slides/ieee-wa-smc-2026-invited-talk.pdf" download>Slides</a></li>
   <li>Invited talk, Sunnybank Chamber of Commerce (29 April 2026): <em>AI Is Changing Business: What Queensland SMEs Need to Know Now</em>  <a class="inline-link" href="/assets/img/qld-sme-ai-2026-poster.jpg" target="_blank" rel="noopener noreferrer">Poster</a></li>
   <li>Keynote, QUT Digital Media Research Centre (2023)</li>
   <li>Invited speaker, AIBDF 2024 and ACSW 2024</li>
