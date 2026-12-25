@@ -85,6 +85,7 @@ He commenced his fully funded PhD in Computer Science at The University of Weste
 
 <div class="showcase-grid">
   <a class="showcase-card showcase-card-featured" href="https://taotao1992.github.io/ai-evolution-atlas/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;">
+    <div class="card-3d" data-s3d="/assets/3d/atlas.s3d"><img src="/assets/3d/atlas.webp" width="92" height="92" alt="" loading="lazy" /></div>
     <h3>AI Evolution Atlas</h3>
     <p>An illustrated, interactive history of AI, with a learning path, landmark papers, and current research. Experimental course development · test edition.</p>
     <div class="chip-row">
@@ -94,6 +95,7 @@ He commenced his fully funded PhD in Computer Science at The University of Weste
     </div>
   </a>
   <a class="showcase-card" href="/teaching-supervision/" style="text-decoration:none;color:inherit;">
+    <div class="card-3d" data-s3d="/assets/3d/teaching.s3d"><img src="/assets/3d/teaching.webp" width="92" height="92" alt="" loading="lazy" /></div>
     <h3>Teaching & Supervision</h3>
     <p>Course leadership, curriculum design, and HDR supervision across AI and software systems.</p>
     <div class="chip-row">
@@ -103,6 +105,7 @@ He commenced his fully funded PhD in Computer Science at The University of Weste
     </div>
   </a>
   <a class="showcase-card" href="/grants-projects/" style="text-decoration:none;color:inherit;">
+    <div class="card-3d" data-s3d="/assets/3d/grants.s3d"><img src="/assets/3d/grants.webp" width="92" height="92" alt="" loading="lazy" /></div>
     <h3>Grants &amp; Key Projects</h3>
     <p>Industry-linked PhD awards and translational AI projects spanning construction, materials, and renewable energy.</p>
     <div class="chip-row">
@@ -112,6 +115,7 @@ He commenced his fully funded PhD in Computer Science at The University of Weste
     </div>
   </a>
   <a class="showcase-card" href="/professional-activities/" style="text-decoration:none;color:inherit;">
+    <div class="card-3d" data-s3d="/assets/3d/service.s3d"><img src="/assets/3d/service.webp" width="92" height="92" alt="" loading="lazy" /></div>
     <h3>Service & Professional Activities</h3>
     <p>Editorial roles, reviewer contributions, and conference organization for the research community.</p>
     <div class="chip-row">
