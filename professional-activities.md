@@ -21,18 +21,21 @@ permalink: /professional-activities/
 
 ## Journal Reviewer
 
-<div class="showcase-grid">
+<div class="teaching-grid">
   <div class="showcase-card">
     <h3>IEEE / ACM</h3>
-    <p>IEEE Transactions on Knowledge and Data Engineering (TKDE), ACM Transactions on Knowledge Discovery from Data (TKDD), and related venues.</p>
+    <p><strong>IEEE Transactions on:</strong> Knowledge and Data Engineering (TKDE); Information Forensics and Security (TIFS); Dependable and Secure Computing (TDSC); Services Computing (TSC); Big Data (TBD); Network Science and Engineering (TNSE); Evolutionary Computation (TEVC); Multimedia (TMM)<br/>
+    <strong>ACM:</strong> Computing Surveys (CSUR); Transactions on Knowledge Discovery from Data (TKDD); Transactions on Recommender Systems (TORS)</p>
   </div>
-  <div class="showcase-card">
-    <h3>Springer / Elsevier / PLOS</h3>
-    <p>World Wide Web Journal, Computing Journal, Array, Knowledge-Based Systems (KBS), ISA Transactions, and PLOS ONE.</p>
-  </div>
-  <div class="showcase-card">
-    <h3>Editorial Role</h3>
-    <p>Natural Language Processing Journal <span class="small">(Associate Editor)</span>.</p>
+  <div class="teaching-col">
+    <div class="showcase-card">
+      <h3>Editorial Role</h3>
+      <p>Natural Language Processing Journal <span class="small">(Associate Editor)</span></p>
+    </div>
+    <div class="showcase-card">
+      <h3>Elsevier / Springer / Others</h3>
+      <p>Information Fusion; Knowledge-Based Systems (KBS); Neurocomputing; Array; ISA Transactions; World Wide Web Journal; Computing; PLOS ONE; Journal of Circuits, Systems, and Computers; Transactions on Graph Intelligence and Network Applications</p>
+    </div>
   </div>
 </div>
 
@@ -40,14 +43,14 @@ permalink: /professional-activities/
 
 <div class="glass">
   <strong>Area Chair:</strong> DASFAA 2027 (Research Track) <a class="inline-link" href="https://dasfaa2027.github.io/">View</a><br/>
-  <strong>Meta Reviewer:</strong> ADMA (2024, 2026)<br/>
-  <strong>Program Committee Member:</strong> WWW (2024-2026); CIKM (2022-2025); APWeb (2023); IEEE BigData (2023); DASFAA (2023-2026); BESC (2022-2023); EUSPN (2022); ACIS (2022); AJCAI (2021); ADMA (2019-2020); ADC (2019-2020)
+  <strong>Meta Reviewer:</strong> ADMA (2024-2026)<br/>
+  <strong>Program Committee Member:</strong> AAAI (2021-2022, 2027); WWW (2024-2026); CIKM (2022-2025); APWeb-WAIM (2023); IEEE BigData (2023); DASFAA (2023-2026); BESC (2022-2023); EUSPN (2022); ACIS (2022); AJCAI (2021); ADMA (2019-2020); ADC (2019-2020)
 </div>
 
 ## Conference Reviewer
 
 <div class="glass">
-  CVPR (2026); NeurIPS; SIGKDD (2023); AAAI (2021-2022); IEEE ICDE (2020); ACM CIKM (2017, 2018, 2021); DASFAA (2019); PAKDD (2020); ADC (2021); APWeb (2020)
+  NeurIPS (2026); CVPR (2026-2027); WWW (2027); ACL Rolling Review (2026); SIGKDD (2023); IEEE ICDE (2020); ACM CIKM (2017, 2018, 2021); DASFAA (2019); PAKDD (2020); ADC (2021, 2026); APWeb-WAIM (2020, 2024, 2026)
 </div>
 
 ## Organized Conference & Special Sessions
@@ -57,6 +60,8 @@ permalink: /professional-activities/
   <li>Publicity Chair, The 10th International Conference on Data Storage and Data Engineering (DSDE 2027) <a class="inline-link" href="https://www.dsde.org/Committee.html">View</a></li>
   <li>Local Chair, The 37th Australasian Database Conference (ADC 2026) <a class="inline-link" href="https://adc-conference.github.io/2026/organisation">View</a></li>
   <li>Guest Editor, Array: Special issue on Multi-modal learning and its applications in the open environment <a class="inline-link" href="https://www.sciencedirect.com/journal/array/about/call-for-papers">View</a></li>
+  <li>Workshop Co-Organizer, IEEE AITest 2025: Challenges and Innovations in Large Language Models <a class="inline-link" href="https://conf.researchr.org/track/cisose-2025/ai-test2025">View</a></li>
+  <li>Guest Editor, Discover Computing: Collection on Advanced Pattern Recognition with AI <a class="inline-link" href="https://link.springer.com/collections/diahciabdj">View</a></li>
   <li>Registration Management Chair, ADMA 2024 <a class="inline-link" href="https://adma2024.github.io/organisation_committee.html">View</a></li>
   <li>Workshop Co-Chair, IEEE DSC 2023</li>
   <li>Special Session Chair, BESC 2023 <a class="inline-link" href="https://besc-conf.org/2023/conference-committee">View</a></li>
