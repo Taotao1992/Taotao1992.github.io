@@ -100,16 +100,25 @@ permalink: /teaching-supervision/
         <span class="small">Institute for Agriculture, Climate and the Environment</span></li>
     </ul>
   </div>
-  <div class="showcase-card">
-    <h3>Graduated</h3>
-    <ul class="timeline people">
-      <li><strong>Simi Job</strong>, Ph.D., UniSQ
-        <span class="small">Associate Supervisor · 2026</span></li>
-      <li><strong>Aditya Prabhakara Kamath</strong>, Ph.D., UniSQ
-        <span class="small">Associate Supervisor</span></li>
-      <li><strong>Amrit Regmi</strong>, Master of Data Science, UniSQ
-        <span class="small">Principal Supervisor · 2025</span>
-        <span class="small">Thesis: Reducing Travel Time for Emergency Vehicles</span></li>
-    </ul>
+  <div class="teaching-col">
+    <div class="showcase-card">
+      <h3>Thesis Under Examination</h3>
+      <ul class="timeline people">
+        <li><strong>Aditya Prabhakara Kamath</strong>, Ph.D. candidate, UniSQ
+          <span class="small">Associate Supervisor · submitted November 2026</span>
+          <span class="small">Thesis: Implementation of Explainable Artificial Intelligence using Physiological Signals on Deep Learning Models</span></li>
+      </ul>
+    </div>
+    <div class="showcase-card">
+      <h3>Graduated</h3>
+      <ul class="timeline people">
+        <li><strong>Simi Job</strong>, Ph.D., UniSQ
+          <span class="small">Associate Supervisor · 2026</span>
+          <span class="small">Thesis: Causality&#8209;Driven Graph Neural Networks for Robust Classification</span></li>
+        <li><strong>Amrit Regmi</strong>, Master of Data Science, UniSQ
+          <span class="small">Principal Supervisor · 2025</span>
+          <span class="small">Thesis: Reducing Travel Time for Emergency Vehicles</span></li>
+      </ul>
+    </div>
   </div>
 </div>
