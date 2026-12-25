@@ -56,30 +56,47 @@ main h3{margin-top:16px;font-size:16px;color:var(--fg)}
 
 .hero{
   display:grid;
-  grid-template-columns:minmax(168px, 190px) minmax(0, 1fr);
-  gap:24px;
+  grid-template-columns:168px minmax(0, 1fr);
+  gap:28px;
   align-items:start;
   margin-bottom:18px;
 }
-.hero-profile{
-  padding:10px;
-  border-radius:24px;
-  border:1px solid #d5e2f3;
-  background:
-    radial-gradient(circle at top center, rgba(219,234,254,0.45), transparent 44%),
-    linear-gradient(180deg, #ffffff, #f8fbff);
-  box-shadow:0 18px 42px rgba(15,23,42,0.08);
+/* 3D avatar: the colour card is plain CSS, the figure is drawn on top by assets/s3d.js (the img is the fallback) */
+.hero-avatar{
+  position:relative;
+  width:168px;
+  aspect-ratio:168 / 184;
+  margin-top:-6px;
+  isolation:isolate;
+  cursor:grab;
+  touch-action:pan-y;
+  user-select:none;
+  -webkit-user-select:none;
 }
-.avatar{
+.hero-avatar::before{
+  content:"";
+  position:absolute;
+  inset:14px 0 0;
+  z-index:-1;
+  border-radius:18px;
+  background:
+    radial-gradient(58% 46% at 40% 34%, rgba(255,255,255,.42), rgba(255,255,255,0) 100%),
+    radial-gradient(70% 60% at 100% 18%, rgba(167,139,250,.75), rgba(167,139,250,0) 100%),
+    radial-gradient(80% 60% at 0% 100%, rgba(34,211,238,.45), rgba(34,211,238,0) 100%),
+    linear-gradient(155deg, #3f9bff 0%, #3b6cf6 42%, #5b3fe0 78%, #7434d6 100%);
+  box-shadow:0 14px 30px rgba(59,76,202,.22), 0 2px 6px rgba(15,23,42,.10);
+}
+.hero-avatar img,
+.hero-avatar canvas{
+  position:absolute;
+  inset:0;
   display:block;
   width:100%;
-  aspect-ratio:1 / 1;
-  border-radius:18px;
-  object-fit:cover;
-  object-position:center center;
-  border:1px solid rgba(148,163,184,0.22);
-  background:#ffffff;
+  height:100%;
 }
+.hero-avatar img{pointer-events:none}
+.hero-avatar.is-live img{visibility:hidden}
+.hero-avatar.is-grabbed{cursor:grabbing}
 .hero-main{
   min-width:260px;
   display:flex;
@@ -267,9 +284,8 @@ hr{border:0;border-top:1px solid var(--border);margin:24px 0}
     grid-template-columns:1fr;
     gap:18px;
   }
-  .hero-profile{
-    max-width:210px;
-    margin:0 auto;
+  .hero-avatar{
+    margin:-12px auto 0;
   }
   .hero-copy{
     padding-top:0;
