@@ -11,6 +11,7 @@ permalink: /professional-activities/
   <p>Contributing to the global research community through editorial service, peer review, conference leadership, invited talks, and public engagement.</p>
   <div class="chip-row">
     <span class="chip">Associate Editor</span>
+    <span class="chip">Area Chair</span>
     <span class="chip">Meta Reviewer</span>
     <span class="chip">Local Chair</span>
     <span class="chip">Program Committee</span>
@@ -35,10 +36,12 @@ permalink: /professional-activities/
   </div>
 </div>
 
-## Conference Program Committee Member
+## Conference Program Committee
 
 <div class="glass">
-  WWW (2024-2026); ADMA 2024 and 2026 (Meta Reviewer); CIKM (2022-2025); APWeb (2023); IEEE BigData (2023); DASFAA (2023-2026); BESC (2022-2023); EUSPN (2022); ACIS (2022); AJCAI (2021); ADMA (2019-2020); ADC (2019-2020)
+  <strong>Area Chair:</strong> DASFAA 2027 (Research Track) <a class="inline-link" href="https://dasfaa2027.github.io/">View</a><br/>
+  <strong>Meta Reviewer:</strong> ADMA (2024, 2026)<br/>
+  <strong>Program Committee Member:</strong> WWW (2024-2026); CIKM (2022-2025); APWeb (2023); IEEE BigData (2023); DASFAA (2023-2026); BESC (2022-2023); EUSPN (2022); ACIS (2022); AJCAI (2021); ADMA (2019-2020); ADC (2019-2020)
 </div>
 
 ## Conference Reviewer
@@ -50,7 +53,8 @@ permalink: /professional-activities/
 ## Organized Conference & Special Sessions
 
 <ul class="timeline">
-  <li>Special Session Track Chair, ADMA 2027</li>
+  <li>Special Session Track Chair, ADMA 2027 <a class="inline-link" href="https://adma2027.github.io/organisation_committee.html">View</a></li>
+  <li>Publicity Chair, The 10th International Conference on Data Storage and Data Engineering (DSDE 2027) <a class="inline-link" href="https://www.dsde.org/Committee.html">View</a></li>
   <li>Local Chair, The 37th Australasian Database Conference (ADC 2026) <a class="inline-link" href="https://adc-conference.github.io/2026/organisation">View</a></li>
   <li>Guest Editor, Array: Special issue on Multi-modal learning and its applications in the open environment <a class="inline-link" href="https://www.sciencedirect.com/journal/array/about/call-for-papers">View</a></li>
   <li>Registration Management Chair, ADMA 2024 <a class="inline-link" href="https://adma2024.github.io/organisation_committee.html">View</a></li>
