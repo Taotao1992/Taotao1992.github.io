@@ -1,11 +1,12 @@
 ---
 layout: default
 title: Home
+s3d: true
 ---
 
 <div class="hero">
-  <div class="hero-profile">
-    <img class="avatar" src="/assets/img/avatar-cartoon.jpg" alt="Cartoon portrait of Taotao Cai" />
+  <div class="hero-portrait" data-s3d="/assets/3d/portrait.s3d">
+    <img src="/assets/3d/portrait.webp" width="236" height="290" alt="Portrait of A/Prof. Taotao Cai" fetchpriority="high" />
   </div>
   <div class="hero-main">
     <div class="hero-copy">
