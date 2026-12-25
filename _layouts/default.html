@@ -6,7 +6,8 @@
     <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
     <meta name="description" content="{{ site.description }}" />
     <link rel="icon" href="{{ "/assets/img/avatar-cartoon.jpg" | relative_url }}" />
-    <link rel="stylesheet" href="{{ "/assets/style.css" | relative_url }}" />
+    <link rel="stylesheet" href="{{ "/assets/style.css" | relative_url }}?v={{ site.time | date: '%y%m%d%H%M' }}" />
+    {% if page.s3d %}<script src="{{ "/assets/s3d.js" | relative_url }}?v={{ site.time | date: '%y%m%d%H%M' }}" defer></script>{% endif %}
   </head>
   <body>
     <header>
