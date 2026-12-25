@@ -198,7 +198,7 @@ void main(){
       this.el = el; this.img = el.querySelector('img'); this.cv = document.createElement('canvas'); this.cv.setAttribute('aria-hidden', 'true');
       this.ctx = this.cv.getContext('2d'); this.y = this.x = 0; this.vy = this.vx = 0; this.ty = this.tx = 0; this.dy = this.dx = 0;
       this.on = false; this.state = 0; this.wake = 0; this.pose = el.dataset.s3dPose ? el.dataset.s3dPose.split(',').map(Number) : null;
-      this.host = el.closest('[data-s3d-hover]');
+      this.link = el.closest('a');
     }
     async start() {
       if (this.state) return; this.state = 1;
@@ -206,7 +206,10 @@ void main(){
         if (!boot()) return;
         this.model = await load(this.el.dataset.s3d); if (dead) return;
         this.el.appendChild(this.cv); this.size(); this.state = 2; this.t0 = performance.now(); this.wake = this.t0 + 5200;
-        if (!this.pose) this.input();
+        if (!this.pose) {
+          if (!this.link) this.input(); // inside a link there is nothing to drag, it only gives a small nod on hover
+          else this.link.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') { this.vy += 2.1; this.poke(); } });
+        }
         this.draw(this.t0); this.el.classList.add('is-live'); kick();
       } catch (e) { this.state = 3; if (this.cv.parentNode) this.cv.remove(); }
     }
