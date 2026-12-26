@@ -23,8 +23,8 @@ permalink: /publications/
 <div class="pubs">
   <div class="pubs-toolbar">
     <div class="pubs-years" role="tablist" aria-label="Filter publications by year">
-      <button class="pubs-year-btn is-active" type="button" role="tab" aria-selected="true" data-year="all">All <span>45</span></button>
-      <button class="pubs-year-btn" type="button" role="tab" aria-selected="false" data-year="2026">2026 <span>14</span></button>
+      <button class="pubs-year-btn is-active" type="button" role="tab" aria-selected="true" data-year="all">All <span>44</span></button>
+      <button class="pubs-year-btn" type="button" role="tab" aria-selected="false" data-year="2026">2026 <span>13</span></button>
       <button class="pubs-year-btn" type="button" role="tab" aria-selected="false" data-year="2025">2025 <span>9</span></button>
       <button class="pubs-year-btn" type="button" role="tab" aria-selected="false" data-year="2024">2024 <span>4</span></button>
       <button class="pubs-year-btn" type="button" role="tab" aria-selected="false" data-year="2023">2023 <span>5</span></button>
@@ -174,16 +174,6 @@ permalink: /publications/
     <div class="pub-title">USF-Net: A Unified Spatiotemporal Fusion Network for Ground-Based Remote Sensing Cloud Image Sequence Extrapolation</div>
     <div class="pub-authors">Penghui Niu, Taotao Cai, Suqi Zhang, Junhua Gu, Ping Zhang, Qiqi Liu, Jianxin Li</div>
     <div class="pub-venue-full">International Journal of Remote Sensing, 2026 <a class="inline-link" href="https://doi.org/10.1080/01431161.2026.2738900">DOI</a></div>
-  </article>
-  <article class="pub-card">
-    <div class="pub-card-top">
-      <span class="pub-venue-tag">Inf. Syst.</span>
-      <span class="pub-type-tag">Journal</span>
-      <span class="badge core">CORE A*</span>
-    </div>
-    <div class="pub-title">Reflection on Community-Diversified Influence Maximization in Social Networks</div>
-    <div class="pub-authors">Jianxin Li, Taotao Cai, Ke Deng, Timos Sellis, Feng Xia</div>
-    <div class="pub-venue-full">Information Systems, 136:102630, 2026 <a class="inline-link" href="https://doi.org/10.1016/j.is.2025.102630">DOI</a></div>
   </article>
 
 </div>

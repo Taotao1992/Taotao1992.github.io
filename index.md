@@ -32,9 +32,7 @@ s3d: true
       </div>
       <div class="contact-row contact-links">
         <a class="inline-link" href="{{ site.scholar_url | escape }}">Google Scholar</a>
-        <a class="inline-link" href="{{ site.dblp_url }}">DBLP</a>
         <a class="inline-link" href="{{ site.orcid_url }}">ORCID</a>
-        <a class="inline-link" href="{{ site.github_url }}">GitHub</a>
         <a class="inline-link" href="{{ site.linkedin_url }}">LinkedIn</a>
         <a class="inline-link" href="https://staffprofile.unisq.edu.au/Profile/Taotao-Cai">UniSQ profile</a>
       </div>
