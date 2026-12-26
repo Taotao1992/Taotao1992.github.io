@@ -3,11 +3,56 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-    <meta name="description" content="{{ site.description }}" />
-    <link rel="icon" href="{{ "/assets/img/avatar-cartoon.jpg" | relative_url }}" />
+    {%- if page.url == '/' %}{% capture page_title %}{{ site.title }} · University of Southern Queensland{% endcapture %}{% else %}{% capture page_title %}{{ page.title }} · {{ site.title }}{% endcapture %}{% endif %}
+    {%- assign page_desc = page.description | default: site.description %}
+    <title>{{ page_title | escape }}</title>
+    <meta name="description" content="{{ page_desc | escape }}" />
+    {%- if page.noindex %}
+    <meta name="robots" content="noindex" />
+    {%- else %}
+    <link rel="canonical" href="{{ page.url | absolute_url }}" />
+    {%- endif %}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="{{ site.title | escape }}" />
+    <meta property="og:title" content="{{ page_title | escape }}" />
+    <meta property="og:description" content="{{ page_desc | escape }}" />
+    <meta property="og:url" content="{{ page.url | absolute_url }}" />
+    <meta property="og:image" content="{{ "/assets/img/share-card.jpg" | absolute_url }}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A/Prof. Taotao Cai, Associate Professor in Computing, University of Southern Queensland" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="64x64" href="{{ "/assets/img/icon-64.png" | relative_url }}" />
+    <link rel="apple-touch-icon" href="{{ "/assets/img/icon-180.png" | relative_url }}" />
     <link rel="stylesheet" href="{{ "/assets/style.css" | relative_url }}?v={{ site.time | date: '%y%m%d%H%M' }}" />
     {% if page.s3d %}<script src="{{ "/assets/s3d.js" | relative_url }}?v={{ site.time | date: '%y%m%d%H%M' }}" defer></script>{% endif %}
+    {%- if page.url == '/' %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Taotao Cai",
+        "honorificPrefix": "A/Prof.",
+        "jobTitle": "Associate Professor in Computing",
+        "url": "{{ '/' | absolute_url }}",
+        "image": "{{ '/assets/img/avatar-cartoon.jpg' | absolute_url }}",
+        "worksFor": { "@type": "CollegeOrUniversity", "name": "University of Southern Queensland", "url": "https://www.unisq.edu.au/" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Deakin University" },
+          { "@type": "CollegeOrUniversity", "name": "Shenzhen University" }
+        ],
+        "knowsAbout": ["Trustworthy AI agents", "Agent memory", "Data provenance", "Graph data management", "Influence maximisation"],
+        "sameAs": [
+          {{ site.scholar_url | jsonify }},
+          {{ site.dblp_url | jsonify }},
+          {{ site.orcid_url | jsonify }},
+          {{ site.linkedin_url | jsonify }},
+          {{ site.github_url | jsonify }},
+          "https://staffprofile.unisq.edu.au/Profile/Taotao-Cai"
+        ]
+      }
+    </script>
+    {%- endif %}
   </head>
   <body>
     <header>
@@ -88,10 +133,10 @@
         </svg>
       </div>
       <div class="footer-inner small">
-        <div>© {{ "now" | date: "%Y" }} {{ site.title }} · {{ site.affiliation }}</div>
+        <div>© <span id="footer-year">{{ "now" | date: "%Y" }}</span> {{ site.title }} · {{ site.affiliation }}</div>
         <div>
           <a href="mailto:{{ site.email }}">Email</a> ·
-          <a href="{{ site.scholar_url }}">Google Scholar</a> ·
+          <a href="{{ site.scholar_url | escape }}">Google Scholar</a> ·
           <a href="{{ site.dblp_url }}">DBLP</a> ·
           <a href="{{ site.linkedin_url }}">LinkedIn</a>
         </div>
@@ -166,6 +211,10 @@
     </script>
       {% endif %}
     <script>
+      (function () {
+        const year = document.getElementById('footer-year');
+        if (year) year.textContent = new Date().getFullYear();
+      })();
       (function () {
         const label = document.getElementById('visitor-origin-label');
         if (!label || !window.Intl) return;
