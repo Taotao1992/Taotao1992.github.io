@@ -39,10 +39,6 @@ s3d: true
       <span class="contact-icon"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5 2.5 9.5 12 14l9.5-4.5L12 5Z"/><path d="M6.5 11.6v4.1c0 1.2 2.5 2.8 5.5 2.8s5.5-1.6 5.5-2.8v-4.1"/><path d="M21.5 9.5v5.2"/></svg></span>
       <span class="contact-text"><strong>Google Scholar</strong><small>Publications</small></span>
     </a>
-    <a class="contact-item" href="{{ site.orcid_url }}">
-      <span class="contact-icon"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.75h14A2.25 2.25 0 0 1 21.25 7v10A2.25 2.25 0 0 1 19 19.25H5A2.25 2.25 0 0 1 2.75 17V7A2.25 2.25 0 0 1 5 4.75Z"/><circle cx="8.6" cy="10.2" r="1.9"/><path d="M5.6 15.8c.4-1.6 1.6-2.4 3-2.4s2.6.8 3 2.4"/><path d="M14.6 9.6h3.6M14.6 13.2h3.6"/></svg></span>
-      <span class="contact-text"><strong>ORCID</strong><small>0000-0002-3624-6120</small></span>
-    </a>
     <a class="contact-item" href="{{ site.linkedin_url }}">
       <span class="contact-icon"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.8" cy="8.6" r="3.1"/><path d="M2.8 18.6c.5-3 2.9-4.9 6-4.9s5.5 1.9 6 4.9"/><path d="M15.4 5.9a3 3 0 0 1 0 5.5"/><path d="M17.2 14.2c2.2.6 3.7 2.2 4.1 4.4"/></svg></span>
       <span class="contact-text"><strong>LinkedIn</strong><small>Updates</small></span>
