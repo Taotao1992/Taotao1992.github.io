@@ -63,9 +63,8 @@ wide: true
       <p>Dr Taotao Cai is an Associate Professor in Computing at the University of Southern Queensland (UniSQ), Program Director for the Master of Cyber Security, and an Honorary Lecturer at Macquarie University. He has also undertaken leadership roles in HDR coordination and major course convenorship in Data Science and Artificial Intelligence.</p>
       <p>He commenced his fully funded PhD in Computer Science at The University of Western Australia in January 2017 and transferred to Deakin University in March 2019 following his principal supervisor’s move. He completed his PhD at Deakin University in November 2020. Prior to this, he obtained an M.Phil. in Computer Science from Shenzhen University. Before joining UniSQ, he was an Associate Research Fellow at Deakin University and a Postdoctoral Research Fellow at Macquarie University.</p>
       <ol class="path" aria-label="Academic path">
-        <li><strong>Shenzhen University</strong><span>M.Phil. in Computer Science</span></li>
-        <li><strong>UWA</strong><span>PhD, from January 2017</span></li>
-        <li><strong>Deakin University</strong><span>PhD, November 2020; Associate Research Fellow</span></li>
+        <li><strong>UWA</strong><span>PhD commenced, Jan 2017</span></li>
+        <li><strong>Deakin University</strong><span>PhD completed, Nov 2020</span><span>Associate Research Fellow</span></li>
         <li><strong>Macquarie University</strong><span>Postdoctoral Research Fellow</span></li>
         <li class="is-now"><strong>UniSQ</strong><span>Associate Professor in Computing</span></li>
       </ol>
