@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Teaching & Supervision
+description: "Courses in AI, machine learning, NLP and software design, Master of Cyber Security leadership, and current and graduated research students at UniSQ."
 permalink: /teaching-supervision/
 ---
 
@@ -14,7 +15,7 @@ permalink: /teaching-supervision/
     <span class="chip">HDR Coordinator</span>
     <span class="chip">Unit Convenor</span>
     <span class="chip">Curriculum Design</span>
-    <span class="chip">AI & Data</span>
+    <span class="chip">AI &amp; Data</span>
     <span class="chip">Student Success</span>
   </div>
 </div>
@@ -24,9 +25,9 @@ permalink: /teaching-supervision/
 
 <div class="glass">
   <ul class="timeline">
-    <li><strong>Program Director</strong>, Master of Cyber Security (MCYS), UniSQ (2026-present)</li>
+    <li><strong>Program Director</strong>, Master of Cyber Security (MCYS), UniSQ (2026–present)</li>
     <li><strong>HDR Coordinator</strong>, School of Mathematics, Physics and Computing, UniSQ (2025)</li>
-    <li><strong>Major Convenor (Data Science and AI)</strong>, School of MPC, UniSQ (2024-2025)</li>
+    <li><strong>Major Convenor (Data Science and AI)</strong>, School of MPC, UniSQ (2024–2025)</li>
     <li><strong>Course Design Lead</strong> for CSC2220 (Artificial Intelligence) with project-based, research-embedded curriculum</li>
   </ul>
 </div>
@@ -70,8 +71,8 @@ permalink: /teaching-supervision/
     <div class="showcase-card">
       <h3>Deakin University</h3>
       <ul class="timeline">
-        <li>SIT722 — Database and Information Retrieval <span class="small">(Guest Lecturer & Tutor)</span></li>
-        <li>SIT744 — Practical Machine Learning for Data Science <span class="small">(Guest Lecturer & Tutor; OSI: 100%)</span></li>
+        <li>SIT722 — Database and Information Retrieval <span class="small">(Guest Lecturer &amp; Tutor)</span></li>
+        <li>SIT744 — Practical Machine Learning for Data Science <span class="small">(Guest Lecturer &amp; Tutor; OSI: 100%)</span></li>
       </ul>
     </div>
     <div class="showcase-card">

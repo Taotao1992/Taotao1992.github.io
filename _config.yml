@@ -1,12 +1,14 @@
 title: "A/Prof. Taotao Cai"
-description: "Associate Professor in Computing | Program Director (MCYS) | AI and Graph Learning"
+description: "A/Prof. Taotao Cai, University of Southern Queensland (UniSQ): trustworthy AI agents, agent memory and provenance, graph data, and AI for construction and energy."
 url: "https://taotao1992.github.io"
 tagline: "Associate Professor (Level D) · Program Director, Master of Cyber Security"
 affiliation: "School of Science, Engineering and Digital Technologies, University of Southern Queensland"
 email: "taotao.cai@unisq.edu.au"
-scholar_url: "https://scholar.google.com/citations?user=fVUvY0QAAAAJ&hl=zh-CN"
+scholar_url: "https://scholar.google.com/citations?user=fVUvY0QAAAAJ&hl=en"
 dblp_url: "https://dblp.org/pid/168/4683.html"
 linkedin_url: "https://www.linkedin.com/in/taotao-cai-24a328140/"
+orcid_url: "https://orcid.org/0000-0002-3624-6120"
+github_url: "https://github.com/Taotao1992"
 markdown: kramdown
 kramdown:
   input: GFM
