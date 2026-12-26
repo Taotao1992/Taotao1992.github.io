@@ -25,20 +25,47 @@ s3d: true
         <span class="hero-pill">Industry Translation</span>
       </div>
     </div>
-    <div class="card list-tight hero-contact">
-      <strong>Contact &amp; Links</strong>
-      <div class="contact-row">
-        <a href="mailto:taotao.cai@unisq.edu.au">taotao.cai@unisq.edu.au</a>
-      </div>
-      <div class="contact-row contact-links">
-        <a class="inline-link" href="{{ site.scholar_url | escape }}">Google Scholar</a>
-        <a class="inline-link" href="{{ site.orcid_url }}">ORCID</a>
-        <a class="inline-link" href="{{ site.linkedin_url }}">LinkedIn</a>
-        <a class="inline-link" href="https://staffprofile.unisq.edu.au/Profile/Taotao-Cai">UniSQ profile</a>
-      </div>
+  </div>
+  <div class="contact-strip" role="group" aria-label="Contact and profiles">
+    <div class="contact-mail">
+      <a class="contact-item" href="mailto:taotao.cai@unisq.edu.au">
+        <span class="contact-icon"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.75h15a1.75 1.75 0 0 1 1.75 1.75v9a1.75 1.75 0 0 1-1.75 1.75h-15a1.75 1.75 0 0 1-1.75-1.75v-9A1.75 1.75 0 0 1 4.5 5.75Z"/><path d="m3.4 7 7.4 5.6a2 2 0 0 0 2.4 0L20.6 7"/></svg></span>
+        <span class="contact-text"><strong>Email</strong><small>taotao.cai@unisq.edu.au</small></span>
+      </a>
+      <button class="contact-copy" type="button" data-copy="taotao.cai@unisq.edu.au" aria-label="Copy email address" title="Copy email address"><svg class="line-icon icon-copy" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 8.75h8a1.75 1.75 0 0 1 1.75 1.75v8a1.75 1.75 0 0 1-1.75 1.75h-8a1.75 1.75 0 0 1-1.75-1.75v-8a1.75 1.75 0 0 1 1.75-1.75Z"/><path d="M15.25 5.75V5.5a1.75 1.75 0 0 0-1.75-1.75h-8A1.75 1.75 0 0 0 3.75 5.5v8a1.75 1.75 0 0 0 1.75 1.75h.25"/></svg><svg class="line-icon icon-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.6 4.6 4.6L19.2 7.4"/></svg></button>
+      <span class="sr-only" aria-live="polite"></span>
     </div>
+    <a class="contact-item" href="{{ site.scholar_url | escape }}">
+      <span class="contact-icon"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5 2.5 9.5 12 14l9.5-4.5L12 5Z"/><path d="M6.5 11.6v4.1c0 1.2 2.5 2.8 5.5 2.8s5.5-1.6 5.5-2.8v-4.1"/><path d="M21.5 9.5v5.2"/></svg></span>
+      <span class="contact-text"><strong>Google Scholar</strong><small>Publications</small></span>
+    </a>
+    <a class="contact-item" href="{{ site.orcid_url }}">
+      <span class="contact-icon"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.75h14A2.25 2.25 0 0 1 21.25 7v10A2.25 2.25 0 0 1 19 19.25H5A2.25 2.25 0 0 1 2.75 17V7A2.25 2.25 0 0 1 5 4.75Z"/><circle cx="8.6" cy="10.2" r="1.9"/><path d="M5.6 15.8c.4-1.6 1.6-2.4 3-2.4s2.6.8 3 2.4"/><path d="M14.6 9.6h3.6M14.6 13.2h3.6"/></svg></span>
+      <span class="contact-text"><strong>ORCID</strong><small>0000-0002-3624-6120</small></span>
+    </a>
+    <a class="contact-item" href="{{ site.linkedin_url }}">
+      <span class="contact-icon"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.8" cy="8.6" r="3.1"/><path d="M2.8 18.6c.5-3 2.9-4.9 6-4.9s5.5 1.9 6 4.9"/><path d="M15.4 5.9a3 3 0 0 1 0 5.5"/><path d="M17.2 14.2c2.2.6 3.7 2.2 4.1 4.4"/></svg></span>
+      <span class="contact-text"><strong>LinkedIn</strong><small>Updates</small></span>
+    </a>
+    <a class="contact-item" href="https://staffprofile.unisq.edu.au/Profile/Taotao-Cai">
+      <span class="contact-icon"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.75 3 8.5h18L12 3.75Z"/><path d="M5.5 11.2v5.3M9.8 11.2v5.3M14.2 11.2v5.3M18.5 11.2v5.3"/><path d="M3.5 19.5h17"/></svg></span>
+      <span class="contact-text"><strong>UniSQ profile</strong><small>Staff page</small></span>
+    </a>
   </div>
 </div>
+
+<script>
+  document.querySelectorAll('.contact-copy').forEach(function (button) {
+    if (!navigator.clipboard) { button.hidden = true; return; }
+    var said = button.nextElementSibling, timer;
+    button.addEventListener('click', function () {
+      navigator.clipboard.writeText(button.dataset.copy).then(function () {
+        button.classList.add('is-done'); said.textContent = 'Email address copied';
+        clearTimeout(timer); timer = setTimeout(function () { button.classList.remove('is-done'); said.textContent = ''; }, 1800);
+      });
+    });
+  });
+</script>
 
 ## Profile
 
