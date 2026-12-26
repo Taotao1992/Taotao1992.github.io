@@ -197,8 +197,8 @@ void main(){
     constructor(el) {
       this.el = el; this.img = el.querySelector('img'); this.cv = document.createElement('canvas'); this.cv.setAttribute('aria-hidden', 'true');
       this.ctx = this.cv.getContext('2d'); this.y = this.x = 0; this.vy = this.vx = 0; this.ty = this.tx = 0; this.dy = this.dx = 0;
-      this.on = false; this.state = 0; this.wake = 0; this.pose = el.dataset.s3dPose ? el.dataset.s3dPose.split(',').map(Number) : null;
-      this.link = el.closest('a');
+      this.on = false; this.state = 0; this.wake = 0; this.roll = this.rate = 0; this.pose = el.dataset.s3dPose ? el.dataset.s3dPose.split(',').map(Number) : null;
+      this.link = el.closest('a'); this.tags = [...el.querySelectorAll('[data-node]')]; this.sparks = [];
     }
     async start() {
       if (this.state) return; this.state = 1;
@@ -210,20 +210,21 @@ void main(){
           if (!this.link) this.input(); // inside a link there is nothing to drag, it only gives a small nod on hover
           else this.link.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') { this.vy += 2.1; this.poke(); } });
         }
+        if (this.model.H.graph) this.graph();
         this.draw(this.t0); this.el.classList.add('is-live'); kick();
       } catch (e) { this.state = 3; if (this.cv.parentNode) this.cv.remove(); }
     }
     size() {
       const w = this.el.clientWidth, h = this.el.clientHeight, d = Math.min(window.devicePixelRatio || 1, 2) * (this.el.dataset.s3dScale || 1);
-      this.w = Math.max(1, Math.round(w * d)); this.h = Math.max(1, Math.round(h * d));
+      this.w = Math.max(1, Math.round(w * d)); this.h = Math.max(1, Math.round(h * d)); this.tags.forEach(t => { t.home = [t.offsetLeft, t.offsetTop]; });
       if (this.cv.width !== this.w || this.cv.height !== this.h) { this.cv.width = this.w; this.cv.height = this.h; }
     }
     input() {
-      let id = null, px, py;
+      let id = null, px, py, far;
       const el = this.el;
-      el.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse' && e.button) return; id = e.pointerId; px = e.clientX; py = e.clientY; el.setPointerCapture(id); el.classList.add('is-grabbed'); });
-      el.addEventListener('pointermove', e => { if (e.pointerId !== id) return; const V = this.model.H.view, m = V.drag || 1.1; this.dy = Math.max(-m, Math.min(m, this.dy + (e.clientX - px) * .012)); this.dx = Math.max(-.35, Math.min(.45, this.dx + (e.clientY - py) * .006)); px = e.clientX; py = e.clientY; this.held = true; this.poke(); });
-      const up = e => { if (e.pointerId !== id) return; id = null; this.held = false; el.classList.remove('is-grabbed'); this.poke(); };
+      el.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse' && e.button) return; id = e.pointerId; px = e.clientX; py = e.clientY; far = 0; el.setPointerCapture(id); el.classList.add('is-grabbed'); });
+      el.addEventListener('pointermove', e => { if (e.pointerId !== id) return; const V = this.model.H.view, m = V.drag || 1.1; this.dy = Math.max(-m, Math.min(m, this.dy + (e.clientX - px) * .012)); this.dx = Math.max(-.35, Math.min(.45, this.dx + (e.clientY - py) * .006)); far += Math.abs(e.clientX - px) + Math.abs(e.clientY - py); px = e.clientX; py = e.clientY; this.held = true; this.poke(); });
+      const up = e => { if (e.pointerId !== id) return; id = null; this.held = false; el.classList.remove('is-grabbed'); this.poke(); if (this.net && far < 5) this.tap(e.clientX, e.clientY); };
       el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
     }
     poke(t = 2600) { this.wake = Math.max(this.wake, performance.now() + t); kick(); }
@@ -239,7 +240,8 @@ void main(){
       const gy = lim(this.ty + this.dy + Math.sin((now - this.t0) / 1700) * idle * Math.max(0, Math.min(1, (this.wake - now) / 900)), L[0]), gx = lim(this.tx + this.dx, L[1]);
       const f = 7.5; // critically damped spring
       this.vy += (f * f * (gy - this.y) - 2 * f * this.vy) * dt; this.vx += (f * f * (gx - this.x) - 2 * f * this.vx) * dt; this.y += this.vy * dt; this.x += this.vx * dt;
-      return now < this.wake || Math.abs(gy - this.y) + Math.abs(gx - this.x) + Math.abs(this.vy) + Math.abs(this.vx) > .002 || s < 1;
+      if (this.model.H.groups.some(g => g.spin)) { this.rate += ((now < this.wake ? 1 : 0) - this.rate) * dt * 1.1; this.roll += this.rate * dt * .95; }
+      return now < this.wake || this.rate > .01 || Math.abs(gy - this.y) + Math.abs(gx - this.x) + Math.abs(this.vy) + Math.abs(this.vx) > .002 || s < 1;
     }
     draw() {
       const { H } = this.model, c = this.ctx; if (!H.soft) H.soft = [...new Set(H.mats.map(m => m.soft || 0))].filter(Boolean).sort((a, b) => a - b);
@@ -247,6 +249,45 @@ void main(){
       for (const s of [...H.soft, 1]) { // out-of-focus layers are drawn small and scaled up
         const W = Math.round(this.w * s), h = Math.round(this.h * s); this.pass(W, h, s);
         c.drawImage(canvas, 0, 0, W, h, 0, 0, this.w, this.h);
+      }
+      if (this.net) this.overlay(performance.now());
+    }
+    /* ---------- a graph model: labels stay with their nodes, influence spreads along the links ---------- */
+    graph() {
+      const G = this.model.H.graph; this.net = G; this.next = G.n.map(() => []); G.e.forEach(([a, b]) => { this.next[a].push(b); this.next[b].push(a); });
+      this.tags.forEach(t => { t.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') this.spread(+t.dataset.node); }); });
+      this.spread(0, 700);
+    }
+    spread(from, wait = 0) { // independent cascade: every newly reached node tries each neighbour once
+      const now = performance.now() + wait, G = this.net; if (now < (this.busy || 0)) return;
+      const at = { [from]: 0 }, queue = [from]; this.sparks = []; this.hits = [[from, now]];
+      while (queue.length) {
+        queue.sort((a, b) => at[a] - at[b]); const a = queue.shift();
+        for (const b of this.next[a]) {
+          const p = G.n[a], q = G.n[b], t = at[a] + 260 + 520 * Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]);
+          if (b in at && at[b] <= t) continue; if (!(b in at)) queue.push(b); at[b] = t; this.sparks = this.sparks.filter(s => s[1] !== b); this.sparks.push([a, b, now + at[a] + 120, now + t]);
+        }
+      }
+      for (const b in at) if (+b !== from) this.hits.push([+b, now + at[b]]);
+      this.busy = now + Math.max(...Object.values(at)); this.poke(this.busy - performance.now() + 1200);
+    }
+    tap(x, y) { // a click starts the cascade at the nearest node
+      const b = this.el.getBoundingClientRect(), k = this.w / this.el.clientWidth; let best = 0, d = 1e9;
+      this.net.n.forEach((n, i) => { const p = this.dot(n), q = Math.hypot(p[0] / k - (x - b.left), p[1] / k - (y - b.top)); if (q < d) { d = q; best = i; } });
+      if (d < 60) this.spread(best);
+    }
+    dot(p) { const m = this.M, w = m[3] * p[0] + m[7] * p[1] + m[11] * p[2] + m[15]; return [((m[0] * p[0] + m[4] * p[1] + m[8] * p[2] + m[12]) / w * .5 + .5) * this.w, (.5 - (m[1] * p[0] + m[5] * p[1] + m[9] * p[2] + m[13]) / w * .5) * this.h, this.S / w]; }
+    overlay(now) {
+      const G = this.net, c = this.ctx, k = this.w / this.el.clientWidth;
+      for (const t of this.tags) { const p = this.dot(G.n[+t.dataset.node]); t.style.translate = (p[0] / k - t.home[0]).toFixed(2) + 'px ' + (p[1] / k - t.home[1]).toFixed(2) + 'px'; }
+      for (const [a, b, t0, t1] of this.sparks) {
+        const u = (now - t0) / (t1 - t0); if (u <= 0 || u >= 1) continue; const e = u * u * (3 - 2 * u), A = G.n[a], B = G.n[b];
+        const p = this.dot([0, 1, 2].map(i => A[i] + (B[i] - A[i]) * e)), r = .085 * p[2], g = c.createRadialGradient(p[0], p[1], 0, p[0], p[1], r);
+        g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.28, 'rgba(255,214,120,.95)'); g.addColorStop(1, 'rgba(255,176,32,0)'); c.fillStyle = g; c.beginPath(); c.arc(p[0], p[1], r, 0, 7); c.fill();
+      }
+      for (const [n, t0] of this.hits || []) {
+        const u = (now - t0) / 900; if (u <= 0) continue; const t = this.tags.find(t => +t.dataset.node === n); if (t) t.classList.toggle('is-hit', u < 1); if (u >= 1) continue;
+        const p = this.dot(G.n[n]), r = G.n[n][3] * p[2]; c.lineWidth = Math.max(1, .022 * p[2] * (1 - u)); c.strokeStyle = 'rgba(245,166,35,' + (.8 * (1 - u) ** 1.5).toFixed(3) + ')'; c.beginPath(); c.arc(p[0], p[1], r * (1.02 + .75 * (1 - (1 - u) ** 2)), 0, 7); c.stroke();
       }
     }
     pass(W, h, soft) {
@@ -264,9 +305,11 @@ void main(){
       const fit = Math.min(1, W / h * (V.aspect || 1)); // keep the width visible in narrow boxes
       const P = [f * fit * h / W, 0, 0, 0, 0, f * fit, 0, 0, ox, oy, (F + n) / (n - F), -1, 0, 0, 2 * F * n / (n - F), 0], PV = mul(P, view);
       const Ms = []; H.groups.forEach((g, i) => {
-        const L = turn(yaw * (g.y === undefined ? 1 : g.y), pit * (g.x === undefined ? 1 : g.x), yaw * (g.z || 0), g.pivot || T);
+        let L = turn(yaw * (g.y === undefined ? 1 : g.y), pit * (g.x === undefined ? 1 : g.x), yaw * (g.z || 0), g.pivot || T);
+        if (g.spin) { const a = (g.turn || 0) * Math.PI / 180; L = mul(turn(a, 0, 0, g.pivot), mul(turn(0, 0, this.roll * g.spin, g.pivot), turn(-a, 0, 0, g.pivot))); } // a rotor turns about its own axis
         Ms[i] = g.parent === undefined ? L : mul(Ms[g.parent], L);
       });
+      if (this.net) { this.M = mul(PV, Ms[0]); this.S = f * fit * h / 2; }
       gl.enable(gl.DEPTH_TEST); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
       if (tex && soft === 1) {
         const G = H.ground; gl.useProgram(gprog.p); gl.disable(gl.CULL_FACE); gl.enable(gl.BLEND); gl.depthMask(false);
@@ -303,11 +346,12 @@ void main(){
     for (const v of views) if (v.on && v.state === 2 && !v.pose) { if (v.step(dt, now)) more = true; v.draw(); }
     if (more) raf = requestAnimationFrame(loop);
   }
-  const near = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const v = views.find(v => v.el === e.target); near.unobserve(e.target); v.start(); } }), { rootMargin: '300px' });
+  const near = new IntersectionObserver(es => es.forEach(e => { const v = views.find(v => v.el === e.target); v.near = e.isIntersecting; wakeUp(v); }), { rootMargin: '300px' });
+  const wakeUp = v => { if (v.near && !v.state && v.img && getComputedStyle(v.img).display !== 'none') { near.unobserve(v.el); v.start(); } };
   const seen = new IntersectionObserver(es => es.forEach(e => { const v = views.find(v => v.el === e.target); v.on = e.isIntersecting; if (v.on && v.state === 2) v.poke(1200); }));
   views.forEach(v => { near.observe(v.el); seen.observe(v.el); });
   if (window.matchMedia && matchMedia('(hover: hover)').matches) addEventListener('pointermove', e => { if (e.pointerType !== 'touch') for (const v of views) if (v.on) v.aim(e.clientX, e.clientY); }, { passive: true });
   document.addEventListener('mouseleave', () => views.forEach(v => { v.ty = v.tx = 0; if (v.on && v.state === 2) v.poke(900); }));
   document.addEventListener('visibilitychange', () => { if (!document.hidden) kick(); });
-  addEventListener('resize', () => views.forEach(v => { if (v.state === 2) { v.size(); v.draw(); v.poke(300); } }), { passive: true });
+  addEventListener('resize', () => views.forEach(v => { wakeUp(v); if (v.state === 2 && v.el.clientWidth) { v.size(); v.draw(); v.poke(300); } }), { passive: true });
 })();

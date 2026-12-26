@@ -24,6 +24,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" sizes="64x64" href="{{ "/assets/img/icon-64.png" | relative_url }}" />
     <link rel="apple-touch-icon" href="{{ "/assets/img/icon-180.png" | relative_url }}" />
+    <link rel="preload" href="{{ "/assets/fonts/funnel-display.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="{{ "/assets/style.css" | relative_url }}?v={{ site.time | date: '%y%m%d%H%M' }}" />
     {% if page.s3d %}<script src="{{ "/assets/s3d.js" | relative_url }}?v={{ site.time | date: '%y%m%d%H%M' }}" defer></script>{% endif %}
     <script src="{{ "/assets/globe.js" | relative_url }}?v={{ site.time | date: '%y%m%d%H%M' }}" defer></script>
@@ -57,7 +58,7 @@
     <header>
       <div class="header-inner">
         <div class="site-title">
-          <a class="brand" href="{{ "/" | relative_url }}">{{ site.title }}</a>
+          <a href="{{ "/" | relative_url }}">{{ site.title }}</a>
           <div class="site-tagline">{{ site.tagline }}</div>
         </div>
         <nav>
@@ -72,7 +73,7 @@
       </div>
     </header>
 
-    <main class="container">
+    <main class="container{% if page.wide %} container-wide{% endif %}">
       {{ content }}
     </main>
 
