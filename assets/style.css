@@ -95,7 +95,7 @@ main h3{margin-top:16px;font-size:16px;color:var(--fg)}
   height:100%;
 }
 .hero-avatar img{pointer-events:none}
-.hero-avatar.is-live img{visibility:hidden}
+.hero-avatar.is-live img{opacity:0}
 .hero-avatar.is-grabbed{cursor:grabbing}
 .hero-main{
   min-width:260px;
@@ -143,25 +143,103 @@ main h3{margin-top:16px;font-size:16px;color:var(--fg)}
   font-weight:700;
   letter-spacing:0.01em;
 }
-.hero-contact{
-  margin:0;
-  border-color:#d7e4f6;
-  box-shadow:0 14px 30px rgba(15,23,42,0.05);
+/* contact strip: one card, five links */
+.line-icon{
+  width:20px;
+  height:20px;
+  flex:none;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.6;
+  stroke-linecap:round;
+  stroke-linejoin:round;
 }
-.hero-contact a{
-  word-break:break-word;
+.contact-strip{
+  grid-column:1 / -1;
+  display:grid;
+  grid-template-columns:minmax(0,1.48fr) minmax(0,1.1fr) minmax(0,1.24fr) minmax(0,.84fr) minmax(0,1fr);
+  overflow:hidden;
+  border:1px solid #d7e4f6;
+  border-radius:16px;
+  background:#fff;
+  box-shadow:0 14px 30px rgba(15,23,42,.05);
 }
-.contact-row{margin-top:8px}
-.contact-links{
+.contact-strip > * + *{border-left:1px solid #e6edf7}
+.contact-mail{position:relative;display:flex;min-width:0}
+.contact-item{
   display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-top:10px;
+  flex:1;
+  align-items:center;
+  gap:12px;
+  min-width:0;
+  padding:14px 14px 14px 16px;
+  color:var(--fg);
+  text-decoration:none;
+  transition:background .18s ease;
 }
-.contact-links .inline-link{
-  margin:0;
-  padding:4px 11px;
-  font-size:13px;
+.contact-item:hover{background:#f6f9ff}
+.contact-item:focus-visible,
+.contact-copy:focus-visible{outline:2px solid #2563eb;outline-offset:-3px;border-radius:14px}
+.contact-icon{
+  display:grid;
+  flex:none;
+  place-items:center;
+  width:38px;
+  height:38px;
+  border-radius:11px;
+  background:linear-gradient(135deg,#e6f0ff,#efe9ff);
+  color:#2352d8;
+  transition:background .18s ease,color .18s ease;
+}
+.contact-item:hover .contact-icon{background:linear-gradient(135deg,#2563eb,#6d28d9);color:#fff}
+.contact-text{display:grid;min-width:0;line-height:1.34}
+.contact-text strong{font-size:14px;font-weight:680;white-space:nowrap}
+.contact-text small{color:var(--muted);font-size:12.5px;white-space:nowrap}
+.contact-mail .contact-text small{color:var(--link);font-size:13px}
+.contact-mail .contact-item{padding-right:46px}
+.contact-copy{
+  position:absolute;
+  top:50%;
+  right:10px;
+  display:grid;
+  place-items:center;
+  width:32px;
+  height:32px;
+  padding:0;
+  transform:translateY(-50%);
+  border:0;
+  border-radius:9px;
+  background:transparent;
+  color:#64748b;
+  cursor:pointer;
+  transition:background .18s ease,color .18s ease;
+}
+.contact-copy:hover{background:#e9f0fd;color:#1d4ed8}
+.contact-copy .line-icon{grid-area:1 / 1;width:17px;height:17px;transition:opacity .15s ease,transform .15s ease}
+.contact-copy .icon-ok{opacity:0;transform:scale(.6);stroke-width:2.2}
+.contact-copy.is-done{background:#e7f8f0;color:#0f766e}
+.contact-copy.is-done .icon-copy{opacity:0;transform:scale(.6)}
+.contact-copy.is-done .icon-ok{opacity:1;transform:none}
+@media (max-width: 1040px){
+  .contact-strip{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .contact-strip > .contact-item{gap:10px;padding:11px 10px 11px 13px}
+  .contact-strip > .contact-item .contact-icon{width:34px;height:34px;border-radius:10px}
+  .contact-mail{grid-column:1 / -1}
+  .contact-strip > .contact-item{border-top:1px solid #e6edf7}
+  .contact-mail + .contact-item{border-left:0}
+  .contact-strip > .contact-item small{display:none}
+}
+@media (max-width: 760px){
+  .contact-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contact-strip > .contact-item:nth-child(even){border-left:0}
+  .contact-item{gap:11px;padding:11px 10px 11px 13px}
+  .contact-icon{width:34px;height:34px;border-radius:10px}
+}
+@media (max-width: 370px){
+  .contact-strip > .contact-item{gap:8px;padding-right:6px;padding-left:9px}
+  .contact-strip > .contact-item .contact-icon{width:28px;height:28px;border-radius:8px}
+  .contact-strip > .contact-item .line-icon{width:17px;height:17px}
+  .contact-text strong{font-size:13px}
 }
 
 a{color:var(--link)}
