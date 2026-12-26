@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Grants & Key Projects
+description: "Grants and industry projects at UniSQ: AEA Ignite (SafeBuild AI), two National Industry PhD awards, construction safety, fire-safe materials and energy."
 permalink: /grants-projects/
 ---
 
@@ -34,7 +35,7 @@ permalink: /grants-projects/
     <p>Developing an AI-powered safety assurance platform that automates SWMS compliance auditing and generates dynamic safety checklists. The project advances a construction-specific LLM and Proactive Safety Assurance Module from TRL 3 to TRL 5.</p>
     <div class="small"><a href="https://www.aea.gov.au/news/australia-backs-new-wave-high-impact-research-over-725-million-aea-ignite-grants">Official AEA announcement</a></div>
     <div class="impact-note">
-      <span class="pill pill-red">High-Impact Recognition</span>
+      <span class="pill pill-blue">High-Impact Recognition</span>
       <p>Selected as the featured project for Queensland in the Australian Government’s official announcement, which highlighted one representative initiative per state. The release specifically recognised this project’s capacity “to improve construction safety using AI compliance detection.”</p>
     </div>
   </article>
@@ -52,7 +53,7 @@ permalink: /grants-projects/
   <div class="grant-feature-head">
     <div>
       <span class="grant-label">Australian Government · Round 7 · Industry Linked PhD</span>
-      <h3>Two awards with YJ Building Evolution Pty Ltd (2026-2030)</h3>
+      <h3>Two awards with YJ Building Evolution Pty Ltd (2026–2030)</h3>
     </div>
     <span class="grant-value">Up to $576,216</span>
   </div>

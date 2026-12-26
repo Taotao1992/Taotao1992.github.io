@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taotao1992.github.io/sitemap.xml
